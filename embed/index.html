@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Add a free meeting cost calculator to your website. Copy one line of embed code to drop the MeetingCalc widget into any blog, intranet, or page. Light & dark themes.">
+  <meta name="description" content="Add a free meeting cost calculator to your website, blog or intranet. Choose a theme and size, then copy one iframe. No signup, no tracking code.">
   <meta name="keywords" content="embed meeting cost calculator, meeting calculator widget, free calculator embed, add calculator to website, meeting cost widget">
   <meta name="theme-color" content="#3366cc">
   <title>Embed the Meeting Cost Calculator on Your Site (Free Widget)</title>
@@ -13,14 +13,14 @@
   <link rel="canonical" href="https://meetingcalc.com/embed/">
 
   <meta property="og:title" content="Embed the Meeting Cost Calculator on Your Site (Free Widget)">
-  <meta property="og:description" content="Copy one line of embed code to drop the MeetingCalc widget into any site. Free, responsive, light & dark themes.">
+  <meta property="og:description" content="Add a free meeting cost calculator to your website, blog or intranet. Choose a theme and size, then copy one iframe. No signup, no tracking code.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/embed/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Embed the Meeting Cost Calculator on Your Site (Free Widget)">
-  <meta name="twitter:description" content="Copy one line of embed code to drop the MeetingCalc widget into any site. Free, responsive, light & dark themes.">
+  <meta name="twitter:description" content="Add a free meeting cost calculator to your website, blog or intranet. Choose a theme and size, then copy one iframe. No signup, no tracking code.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -46,27 +46,7 @@
 
   <!-- Structured Data: FAQ -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How do I embed the meeting cost calculator on my website?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Copy the embed code from this page and paste it into your site's HTML where you want the calculator to appear. It is a standard iframe plus a small attribution link, so it works in WordPress (Custom HTML block), Webflow, Ghost, Notion, and any site that allows HTML embeds." }
-      },
-      {
-        "@type": "Question",
-        "name": "Is the calculator widget free to embed?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes, completely free. The only condition is keeping the small \"Powered by MeetingCalc\" attribution link that comes with the embed code." }
-      },
-      {
-        "@type": "Question",
-        "name": "Does the widget support dark mode?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose Auto to match the visitor's system setting, or force Light or Dark to match your site. The theme is set with a single parameter in the embed code." }
-      }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I embed the calculator on my website?", "acceptedAnswer": {"@type": "Answer", "text": "Copy the embed code above and paste it into your site's HTML where you want the calculator. It is a standard iframe plus an attribution link, so it works in WordPress (Custom HTML block), Webflow, Ghost, Notion, and anywhere HTML embeds are allowed."}}, {"@type": "Question", "name": "Is the widget free to embed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free. The only condition is keeping the small \"Powered by MeetingCalc\" attribution link included in the embed code."}}, {"@type": "Question", "name": "Does the widget support dark mode?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose Auto to match each visitor's system setting, or force Light or Dark to match your site's design. The theme is set with one parameter in the embed code."}}]}
   </script>
 
   <style>
@@ -149,6 +129,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -157,12 +161,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -203,7 +208,7 @@
 
         <h2 style="margin-top:1.5rem;">2. Copy the embed code</h2>
         <div class="code-box">
-          <textarea id="embed-code" readonly onclick="this.select()"></textarea>
+          <textarea id="embed-code" aria-label="Embed code" readonly onclick="this.select()"></textarea>
         </div>
         <button type="button" class="copy-btn" id="copy-btn">📋 Copy embed code</button>
       </div>
@@ -233,15 +238,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How do I embed the calculator on my website?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How do I embed the calculator on my website?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Copy the embed code above and paste it into your site's HTML where you want the calculator. It is a standard iframe plus an attribution link, so it works in WordPress (Custom HTML block), Webflow, Ghost, Notion, and anywhere HTML embeds are allowed.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Is the widget free to embed?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Is the widget free to embed?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Yes, completely free. The only condition is keeping the small "Powered by MeetingCalc" attribution link included in the embed code.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Does the widget support dark mode?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Does the widget support dark mode?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Yes. Choose Auto to match each visitor's system setting, or force Light or Dark to match your site's design. The theme is set with one parameter in the embed code.</p></div>
           </div>
         </div>
@@ -284,7 +289,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -337,7 +342,7 @@
           var content = this.nextElementSibling;
           var icon = this.querySelector('.accordion-icon');
           var open = !content.classList.contains('active');
-          content.classList.toggle('active', open);
+          content.classList.toggle('active', open); this.setAttribute('aria-expanded', open);
           if (icon) icon.textContent = open ? '−' : '+';
         });
       });

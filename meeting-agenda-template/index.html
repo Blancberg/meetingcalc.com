@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free meeting agenda template: add topics, owners and minutes, watch the total length update, and copy a clean agenda in one click. No signup.">
+  <meta name="description" content="Free meeting agenda template and builder. Pick from 9 meeting types, edit topics, owners and minutes, add a start time, then copy the agenda. No signup.">
   <meta name="keywords" content="meeting agenda template, agenda builder, meeting agenda example, team meeting agenda, one on one agenda template, agenda maker">
   <meta name="theme-color" content="#3366cc">
   <title>Meeting Agenda Template: Free Builder + Examples</title>
@@ -12,15 +12,15 @@
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/meeting-agenda-template/">
 
-  <meta property="og:title" content="Free Meeting Agenda Template &amp; Builder">
-  <meta property="og:description" content="Build a timed agenda and copy it in one click — plus ready-to-use templates for common meetings.">
+  <meta property="og:title" content="Meeting Agenda Template: Free Builder + Examples">
+  <meta property="og:description" content="Free meeting agenda template and builder. Pick from 9 meeting types, edit topics, owners and minutes, add a start time, then copy the agenda. No signup.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/meeting-agenda-template/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Free Meeting Agenda Template &amp; Builder">
-  <meta name="twitter:description" content="Build a timed agenda and copy it in one click — plus ready-to-use templates for common meetings.">
+  <meta name="twitter:title" content="Meeting Agenda Template: Free Builder + Examples">
+  <meta name="twitter:description" content="Free meeting agenda template and builder. Pick from 9 meeting types, edit topics, owners and minutes, add a start time, then copy the agenda. No signup.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -39,11 +39,7 @@
   { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/" }, { "@type": "ListItem", "position": 2, "name": "Meeting Agenda Template", "item": "https://meetingcalc.com/meeting-agenda-template/" } ] }
   </script>
   <script type="application/ld+json">
-  { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-    { "@type": "Question", "name": "What should a meeting agenda include?", "acceptedAnswer": { "@type": "Answer", "text": "A good agenda lists each topic, who's leading it, and how long it should take, plus the meeting's overall goal and any pre-reading. Assigning minutes to each item is what keeps the meeting on time." } },
-    { "@type": "Question", "name": "How do I write a meeting agenda?", "acceptedAnswer": { "@type": "Answer", "text": "Start from the meeting's goal, list only the topics that serve it, assign an owner and a time box to each, and share it in advance so people come prepared. Order items by priority so the most important ones happen while attention is highest." } },
-    { "@type": "Question", "name": "Is this agenda builder free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It runs entirely in your browser, nothing is stored or sent anywhere, and there's no signup. Build your agenda and copy it out in one click." } }
-  ] }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should a meeting agenda include?", "acceptedAnswer": {"@type": "Answer", "text": "Each topic, who's leading it, and how long it should take, plus the meeting's overall goal and any pre-reading. Assigning minutes to each item is what keeps the meeting on time."}}, {"@type": "Question", "name": "How do I write a meeting agenda?", "acceptedAnswer": {"@type": "Answer", "text": "Start from the goal, list only the topics that serve it, assign an owner and a time box to each, and share it in advance. Order items by priority so the most important happen while attention is highest."}}, {"@type": "Question", "name": "Is this agenda builder free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — it runs in your browser, what you type isn't sent to us, and there's no signup. Build your agenda and copy it out in one click."}}]}
   </script>
 
   <style>
@@ -71,7 +67,8 @@
     .builder h2 { font-size: 1.3rem; margin-bottom: 0.25rem; }
     .builder .meta-row { display: grid; grid-template-columns: 2fr 1fr; gap: 0.75rem; margin: 1rem 0; }
     @media (max-width: 560px) { .builder .meta-row { grid-template-columns: 1fr; } }
-    .builder input { width: 100%; padding: 0.6rem; border: 1px solid var(--border); border-radius: 4px; font-size: 0.95rem; background: var(--surface); color: var(--text); }
+    .builder label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.25rem; }
+    .builder input, .builder select { width: 100%; padding: 0.6rem; border: 1px solid var(--border); border-radius: 4px; font-size: 0.95rem; background: var(--surface); color: var(--text); }
     .agenda-head, .row { display: grid; grid-template-columns: 1fr 0.8fr 70px 36px; gap: 0.5rem; align-items: center; }
     .agenda-head { font-size: 0.8rem; color: var(--light-text); margin-bottom: 0.4rem; font-weight: 600; }
     .row { margin-bottom: 0.5rem; }
@@ -117,6 +114,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -125,12 +146,15 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav><ul>
-          <li><a href="/#calculator">Meeting Cost</a></li>
-          <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-          <li><a href="/resources/">Resources</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-        </ul></nav>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
+          </ul>
+        </nav>
       </div>
     </div>
   </header>
@@ -141,7 +165,7 @@
     <section class="hero">
       <div class="container">
         <h1>Meeting Agenda Template &amp; Builder</h1>
-        <p>Build a timed agenda in seconds — add your topics, owners, and minutes, watch the total, and copy a clean agenda to paste into your invite. Free, private, no signup.</p>
+        <p>Start from one of nine meeting templates, change the topics, owners and minutes, and copy a clean agenda into your invite. Add a start time and every item gets a clock time. Free, with no signup.</p>
       </div>
     </section>
 
@@ -149,8 +173,14 @@
       <div class="builder">
         <h2>Build your agenda</h2>
         <div class="meta-row">
-          <input type="text" id="m-title" placeholder="Meeting title (e.g. Weekly team sync)" value="Weekly Team Sync">
-          <input type="text" id="m-goal" placeholder="Goal / desired outcome" value="Align on priorities & unblock work">
+          <div><label for="preset">Start from a template</label>
+          <select id="preset"><option value="weekly">Weekly team meeting (30 min)</option><option value="oneonone">One-on-one (30 min)</option><option value="standup">Daily standup (15 min)</option><option value="kickoff">Project kickoff (60 min)</option><option value="retro">Retrospective (60 min)</option><option value="decision">Decision meeting (45 min)</option><option value="brainstorm">Brainstorm (45 min)</option><option value="townhall">Town hall (45 min)</option><option value="board">Board or committee (90 min)</option><option value="blank">Blank agenda</option></select></div>
+          <div><label for="start-at">Start time (optional)</label>
+          <input type="time" id="start-at"></div>
+        </div>
+        <div class="meta-row">
+          <input type="text" id="m-title" aria-label="Meeting title" placeholder="Meeting title (e.g. Weekly team sync)" value="Weekly Team Sync">
+          <input type="text" id="m-goal" aria-label="Goal or desired outcome" placeholder="Goal / desired outcome" value="Align on priorities & unblock work">
         </div>
         <div class="agenda-head"><span>Topic</span><span>Owner</span><span>Min</span><span></span></div>
         <div id="rows"></div>
@@ -189,9 +219,9 @@
       <div class="container">
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>What should a meeting agenda include?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Each topic, who's leading it, and how long it should take, plus the meeting's overall goal and any pre-reading. Assigning minutes to each item is what keeps the meeting on time.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>How do I write a meeting agenda?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Start from the goal, list only the topics that serve it, assign an owner and a time box to each, and share it in advance. Order items by priority so the most important happen while attention is highest.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Is this agenda builder free?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes — it runs entirely in your browser, nothing is stored or sent anywhere, and there's no signup. Build your agenda and copy it out in one click.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>What should a meeting agenda include?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Each topic, who's leading it, and how long it should take, plus the meeting's overall goal and any pre-reading. Assigning minutes to each item is what keeps the meeting on time.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>How do I write a meeting agenda?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Start from the goal, list only the topics that serve it, assign an owner and a time box to each, and share it in advance. Order items by priority so the most important happen while attention is highest.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Is this agenda builder free?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes — it runs in your browser, what you type isn't sent to us, and there's no signup. Build your agenda and copy it out in one click.</p></div></div>
         </div>
       </div>
     </section>
@@ -233,7 +263,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -241,11 +271,27 @@
     document.getElementById('yr').textContent = new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
       var rows = document.getElementById('rows');
-      var DEFAULTS = [['Wins & updates','', '5'], ['Priorities this week','', '10'], ['Blockers & decisions','', '10'], ['Actions & wrap-up','', '5']];
+      var PRESETS = {
+        weekly: ['Weekly Team Sync', 'Align on priorities & unblock work', [['Wins & updates', 5], ['Metrics & progress to goals', 5], ['Priorities for the week', 10], ['Blockers & decisions', 8], ['Actions & wrap-up', 2]]],
+        oneonone: ['One-on-One', 'Cover their topics first; one next step each', [['Check-in', 5], ['Their topics', 10], ['Feedback, both directions', 8], ['Growth & goals', 5], ['Next steps', 2]]],
+        standup: ['Daily Standup', "Know what's blocked and who is unblocking it", [['Progress toward the sprint goal', 3], ['Quick round: what moved, what is next', 8], ['Blockers', 3], ['Who follows up on what', 1]]],
+        kickoff: ['Project Kickoff', 'Agree scope, roles and first milestones', [['Purpose & background', 5], ['Goals & success metrics', 10], ['Scope: in and out', 10], ['Roles & who decides what', 10], ['Timeline & risks', 15], ['Next steps', 10]]],
+        retro: ['Retrospective', 'Two improvements to try next, each with an owner', [["Ground rules & last retro's actions", 5], ['Silent writing: what helped, what hurt', 10], ['Group the notes into themes', 15], ['Discuss the top two themes', 15], ['Choose two experiments', 10], ['Owners & how we will check', 5]]],
+        decision: ['Decision Meeting', 'Leave with one recorded decision', [['The decision & how we will make it', 3], ['Options & evidence', 7], ['Clarifying questions only', 10], ['Positions & objections', 15], ['Decide & record', 7], ['Who tells whom, by when', 3]]],
+        brainstorm: ['Brainstorm', 'A shortlist of ideas to test', [['Frame the problem', 5], ['Silent idea generation', 10], ['Share & build on ideas', 15], ['Cluster & vote', 10], ['Next steps & owners', 5]]],
+        townhall: ['Town Hall', 'Everyone hears the same story and gets questions answered', [['Where we stand against our goals', 10], ["One team's work in depth", 8], ['Joiners, moves & recognition', 5], ['Q&A, hardest questions first', 20], ['What happens next', 2]]],
+        board: ['Board Meeting', 'Resolutions passed and minuted', [['Apologies, conflicts & last minutes', 5], ['Consent agenda', 10], ['Performance against plan', 20], ['Strategic question', 35], ['Resolutions', 15], ['Actions & next meeting', 5]]],
+        blank: ['', '', [['', ''], ['', ''], ['', '']]]
+      };
+      function load(key) {
+        var t = PRESETS[key] || PRESETS.weekly;
+        document.getElementById('m-title').value = t[0]; document.getElementById('m-goal').value = t[1];
+        rows.innerHTML = ''; t[2].forEach(function (r) { addRow(r[0], '', r[1]); }); update();
+      }
       function addRow(topic, owner, mins) {
         var div = document.createElement('div');
         div.className = 'row';
-        div.innerHTML = '<input type="text" class="t" placeholder="Topic"><input type="text" class="o" placeholder="Owner"><input type="number" class="mn" min="0" max="480" placeholder="min"><button type="button" class="del" aria-label="Remove">×</button>';
+        div.innerHTML = '<input type="text" class="t" placeholder="Topic" aria-label="Topic"><input type="text" class="o" placeholder="Owner" aria-label="Owner"><input type="number" class="mn" min="0" max="480" placeholder="min" aria-label="Minutes"><button type="button" class="del" aria-label="Remove this item">×</button>';
         div.querySelector('.t').value = topic || '';
         div.querySelector('.o').value = owner || '';
         div.querySelector('.mn').value = mins || '';
@@ -255,21 +301,24 @@
       }
       function update() {
         var total = 0;
-        rows.querySelectorAll('.row').forEach(function (r) { total += parseInt(r.querySelector('.mn').value) || 0; });
+        rows.querySelectorAll('.row').forEach(function (r) { total += Math.max(0, parseInt(r.querySelector('.mn').value) || 0); });
         document.getElementById('total').textContent = total;
         var title = document.getElementById('m-title').value || 'Meeting';
         var goal = document.getElementById('m-goal').value;
         var lines = [title.toUpperCase()];
         if (goal) lines.push('Goal: ' + goal);
-        lines.push('Total: ' + total + ' min');
+        var st = document.getElementById('start-at').value, clock = st ? (+st.split(':')[0]) * 60 + (+st.split(':')[1]) : null;
+        function hm(x) { x = x % 1440; return String(Math.floor(x / 60)).padStart(2, '0') + ':' + String(x % 60).padStart(2, '0'); }
+        lines.push((clock !== null ? 'Time: ' + hm(clock) + '–' + hm(clock + total) + ' (' + total + ' min)' : 'Total: ' + total + ' min'));
         lines.push('');
         var n = 1;
         rows.querySelectorAll('.row').forEach(function (r) {
           var t = r.querySelector('.t').value.trim();
-          if (!t) return;
           var o = r.querySelector('.o').value.trim();
-          var m = r.querySelector('.mn').value.trim();
-          lines.push(n + '. ' + t + (m ? ' (' + m + ' min)' : '') + (o ? ' — ' + o : ''));
+          var m = Math.max(0, parseInt(r.querySelector('.mn').value) || 0);
+          if (!t && !m) return;
+          lines.push((clock !== null ? hm(clock) + '  ' : n + '. ') + (t || '(untitled item)') + (m ? ' (' + m + ' min)' : '') + (o ? ' — ' + o : ''));
+          if (clock !== null) clock += m;
           n++;
         });
         document.getElementById('out').value = lines.join('\n');
@@ -278,17 +327,20 @@
       document.getElementById('m-title').addEventListener('input', update);
       document.getElementById('m-goal').addEventListener('input', update);
       document.getElementById('reset').addEventListener('click', function () {
-        rows.innerHTML = ''; DEFAULTS.forEach(function (d) { addRow(d[0], d[1], d[2]); }); update();
+        load(document.getElementById('preset').value);
       });
+      document.getElementById('preset').addEventListener('change', function () { load(this.value); });
+      document.getElementById('start-at').addEventListener('input', update);
       var copyBtn = document.getElementById('copy');
       copyBtn.addEventListener('click', async function () {
         try { await navigator.clipboard.writeText(document.getElementById('out').value); copyBtn.textContent = '✓ Copied!'; copyBtn.classList.add('copied'); setTimeout(function () { copyBtn.textContent = '📋 Copy agenda'; copyBtn.classList.remove('copied'); }, 2000); }
         catch (e) { document.getElementById('out').select(); }
       });
-      DEFAULTS.forEach(function (d) { addRow(d[0], d[1], d[2]); });
-      update();
+      var want = new URLSearchParams(location.search).get('type');
+      if (want && PRESETS[want]) document.getElementById('preset').value = want;
+      load(document.getElementById('preset').value);
 
-      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var c = this.nextElementSibling; var i = this.querySelector('.accordion-icon'); var o = !c.classList.contains('active'); c.classList.toggle('active', o); if (i) i.textContent = o ? '−' : '+'; }); });
+      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var c = this.nextElementSibling; var i = this.querySelector('.accordion-icon'); var o = !c.classList.contains('active'); c.classList.toggle('active', o); this.setAttribute('aria-expanded', o); if (i) i.textContent = o ? '−' : '+'; }); });
     });
   </script>
 </body>

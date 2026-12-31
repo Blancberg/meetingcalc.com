@@ -39,12 +39,7 @@
   { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/" }, { "@type": "ListItem", "position": 2, "name": "Meeting Timer", "item": "https://meetingcalc.com/meeting-timer/" } ] }
   </script>
   <script type="application/ld+json">
-  { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-    { "@type": "Question", "name": "How does a meeting timer help?", "acceptedAnswer": { "@type": "Answer", "text": "A visible countdown creates gentle time pressure that keeps discussion focused and stops meetings overrunning. Time-boxing each agenda item — and showing the clock to the room — is one of the simplest ways to make meetings shorter and sharper." } },
-    { "@type": "Question", "name": "Is this meeting timer free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, completely free with no signup. It runs in your browser, so you can share your screen and the whole room sees the countdown." } },
-    { "@type": "Question", "name": "Can I show a message like \"Meeting starts soon\" or \"Break\"?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Type any message into the on-screen message box, or tap one of the quick buttons. The message shows above the countdown, stays visible in full screen, and is included when you copy a link to the timer." } },
-    { "@type": "Question", "name": "What is time-boxing in a meeting?", "acceptedAnswer": { "@type": "Answer", "text": "Time-boxing means giving each agenda item a fixed amount of time and stopping when it runs out, moving on or explicitly deciding to extend. It prevents one topic from eating the whole meeting." } }
-  ] }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does a meeting timer help?", "acceptedAnswer": {"@type": "Answer", "text": "A visible countdown creates gentle time pressure that keeps discussion focused and stops meetings overrunning. Time-boxing each item and showing the clock is one of the simplest ways to make meetings sharper."}}, {"@type": "Question", "name": "Is this meeting timer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free with no signup. It runs in your browser, so you can share your screen and the whole room sees the countdown."}}, {"@type": "Question", "name": "What is time-boxing in a meeting?", "acceptedAnswer": {"@type": "Answer", "text": "Giving each agenda item a fixed amount of time and stopping when it runs out — then moving on or explicitly deciding to extend. It stops one topic eating the whole meeting."}}, {"@type": "Question", "name": "Can I set a 60-second or 3-minute timer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — tap the 1 min or 3 min preset, or type any number of minutes from 1 to 240 into the custom box and press Set. Short timers are ideal for timed introductions and one-minute standup updates."}}, {"@type": "Question", "name": "Can I use it as a countdown clock to the meeting start?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Share your screen a few minutes early with the countdown running, or use it as a break clock in a long session so everyone can see exactly when you resume. Full screen makes it readable from across a meeting room."}}, {"@type": "Question", "name": "Can I show a message like \"Meeting starts soon\" or \"Break\"?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type any message into the on-screen message box, or tap one of the quick buttons. The message shows above the countdown, stays visible in full screen, and is included when you copy a link to the timer."}}, {"@type": "Question", "name": "How do I add time if the discussion runs on?", "acceptedAnswer": {"@type": "Answer", "text": "Press +1 min or +5 min. The countdown carries on from where it is and the finish time updates, so the group can see what the extension costs."}}, {"@type": "Question", "name": "Can I use this timer on Zoom, Teams or Google Meet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open the timer in its own browser tab, start it, then share that tab in the call. There is nothing to install, and it does not connect to your meeting software."}}, {"@type": "Question", "name": "Does it work as a meeting room timer?", "acceptedAnswer": {"@type": "Answer", "text": "It does. Open it on the room display or cast the full-screen view, and everyone in the room sees the same clock. On a video call, share the browser tab so remote attendees see it too."}}]}
   </script>
 
   <style>
@@ -72,6 +67,14 @@
     .timer-card.over { background: linear-gradient(135deg, #dc2626, #991b1b); }
     .clock { font-size: 6rem; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; line-height: 1; }
     @media (max-width: 560px) { .clock { font-size: 4rem; } }
+    .clock-now { opacity: 0.95; min-height: 1.6em; font-variant-numeric: tabular-nums; }
+    .timer-card.fake-fs { position: fixed; inset: 0; z-index: 1000; border-radius: 0; display: flex; flex-direction: column; justify-content: center; }
+    .timer-card.fake-fs .clock { font-size: 24vw; }
+    .timer-card.fake-fs .presets, .timer-card.fake-fs .custom, .timer-card.fake-fs .opts, .timer-card.fake-fs .chips { display: none; }
+    .timer-card:fullscreen .clock-now { font-size: 3vw; }
+    .preset[aria-pressed="true"] { background: #fff; color: #24489e; }
+    #exit-fs { display: none; }
+    .timer-card:fullscreen #exit-fs, .timer-card.fake-fs #exit-fs { display: inline-block; }
     .clock-label { opacity: 0.9; margin-top: 0.5rem; min-height: 1.4em; }
     .presets { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin: 1.5rem 0 0.5rem; }
     .preset { padding: 0.45rem 1rem; border: 2px solid rgba(255,255,255,0.6); background: transparent; color: #fff; border-radius: 999px; cursor: pointer; font-weight: 600; }
@@ -130,6 +133,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -138,12 +165,15 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav><ul>
-          <li><a href="/#calculator">Meeting Cost</a></li>
-          <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-          <li><a href="/resources/">Resources</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-        </ul></nav>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
+          </ul>
+        </nav>
       </div>
     </div>
   </header>
@@ -154,7 +184,7 @@
     <section class="hero">
       <div class="container">
         <h1>Meeting Timer &amp; Countdown Clock</h1>
-        <p>A free online meeting timer with a big, shareable countdown clock. Pick a time box &mdash; anything from 60 seconds to four hours &mdash; hit start, and let the clock do the gentle nudging. No signup.</p>
+        <p>A free online meeting timer with a big, shareable countdown clock. Pick a time box &mdash; anything from 60 seconds to four hours &mdash; hit start, and everyone can see the time left, the time now and when you'll finish. No signup.</p>
       </div>
     </section>
 
@@ -163,6 +193,7 @@
         <div class="clock-msg" id="msg-display" aria-live="polite"></div>
         <div class="clock" id="clock">05:00</div>
         <div class="clock-label" id="label">Ready</div>
+        <div class="clock-now" id="now-line">&nbsp;</div>
         <div class="presets">
           <button type="button" class="preset" data-min="1">1 min</button>
           <button type="button" class="preset" data-min="3">3 min</button>
@@ -193,7 +224,10 @@
         <div class="controls">
           <button type="button" id="start">▶ Start</button>
           <button type="button" class="ghost" id="pause">⏸ Pause</button>
+          <button type="button" class="ghost" id="plus1">+1 min</button>
+          <button type="button" class="ghost" id="plus5">+5 min</button>
           <button type="button" class="ghost" id="reset">↺ Reset</button>
+          <button type="button" class="ghost" id="exit-fs">✕ Exit full screen</button>
         </div>
       </div>
       <div class="tools-row"><button type="button" class="fs-btn" id="fs">⛶ Full screen</button> &nbsp; <button type="button" class="fs-btn" id="share">🔗 Copy link to this timer</button> &nbsp; <span class="fs-btn" style="text-decoration:none;cursor:default;">Space = start/pause</span></div>
@@ -231,6 +265,24 @@
       </ul>
       <p>Tap <strong>Meeting starts soon</strong> or <strong>10-min break</strong> to set the time and the message in one go, or type your own message &mdash; it appears above the clock in large text, including in full screen. To count down to a fixed start time instead of a duration, pick a clock time in the <em>count down to</em> box. <strong>Copy link to this timer</strong> gives you a URL with the time and message built in, so you can drop it in the chat or bookmark your usual setup.</p>
       <p>In a meeting room, cast the full-screen view to the room display so it works as a room timer everyone can glance at. On a video call, share the browser tab so remote attendees see the same clock as the people in the room &mdash; one of the small fairness fixes in our <a href="/hybrid-meetings/">hybrid meetings guide</a>.</p>
+      <h2>Use it as a meeting clock</h2>
+      <p>Under the countdown you'll always see two more times: the <strong>time now</strong> and the <strong>time the timer will end</strong>. That turns the page into a meeting clock for the room. Nobody has to look at a phone, and "we finish at 10:45" is easier to plan around than "18 minutes left".</p>
+      <ul>
+        <li><strong>One clock for the whole meeting:</strong> enter your finish time in the <em>count down to</em> box and leave it on the room display.</li>
+        <li><strong>One clock per agenda item:</strong> use the presets, and press <em>+1 min</em> or <em>+5 min</em> only when the group agrees to extend.</li>
+        <li><strong>Running over:</strong> at zero the card turns red and counts up, so you can see exactly how late you are.</li>
+      </ul>
+      <p>While the timer runs, the page asks your browser to keep the screen awake. Most current browsers allow this; battery-saver modes may not.</p>
+      <h2>Ready-made timer links</h2>
+      <p>These links open the timer with the time and message already set. Paste one into a calendar invite or bookmark it:</p>
+      <ul>
+        <li><a href="/meeting-timer/?min=15&amp;msg=Daily%20standup">15-minute standup timer</a></li>
+        <li><a href="/meeting-timer/?min=10&amp;msg=Break%20-%20back%20in%2010">10-minute break timer</a></li>
+        <li><a href="/meeting-timer/?min=5&amp;msg=Meeting%20starts%20soon">5-minute "meeting starts soon" countdown</a></li>
+        <li><a href="/meeting-timer/?min=20&amp;msg=Presentation">20-minute presentation timer</a></li>
+        <li><a href="/meeting-timer/?min=25&amp;msg=Focus%20block">25-minute working session</a></li>
+      </ul>
+      <p>A link that counts down to a clock time (such as 14:00) uses the local time of whoever opens it, so for a team in several time zones share your screen instead.</p>
       <h2>Make every minute count</h2>
       <p>A timer keeps a meeting efficient, but the biggest savings come from holding fewer of them. See what your meetings cost with the <a href="/#calculator">meeting cost calculator</a>, or check whether one is needed at all with the <a href="/could-have-been-an-email/">"could this have been an email?" tool</a>.</p>
     </div>
@@ -239,13 +291,15 @@
       <div class="container">
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>How does a meeting timer help?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>A visible countdown creates gentle time pressure that keeps discussion focused and stops meetings overrunning. Time-boxing each item and showing the clock is one of the simplest ways to make meetings sharper.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Is this meeting timer free?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes, completely free with no signup. It runs in your browser, so you can share your screen and the whole room sees the countdown.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>What is time-boxing in a meeting?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Giving each agenda item a fixed amount of time and stopping when it runs out — then moving on or explicitly deciding to extend. It stops one topic eating the whole meeting.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Can I set a 60-second or 3-minute timer?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes — tap the 1 min or 3 min preset, or type any number of minutes from 1 to 240 into the custom box and press Set. Short timers are ideal for timed introductions and one-minute standup updates.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Can I use it as a countdown clock to the meeting start?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes. Share your screen a few minutes early with the countdown running, or use it as a break clock in a long session so everyone can see exactly when you resume. Full screen makes it readable from across a meeting room.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Can I show a message like "Meeting starts soon" or "Break"?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes. Type any message into the on-screen message box, or tap one of the quick buttons. The message shows above the countdown, stays visible in full screen, and is included when you copy a link to the timer.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Does it work as a meeting room timer?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>It does. Open it on the room display or cast the full-screen view, and everyone in the room sees the same clock. On a video call, share the browser tab so remote attendees see it too.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>How does a meeting timer help?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>A visible countdown creates gentle time pressure that keeps discussion focused and stops meetings overrunning. Time-boxing each item and showing the clock is one of the simplest ways to make meetings sharper.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Is this meeting timer free?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes, completely free with no signup. It runs in your browser, so you can share your screen and the whole room sees the countdown.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>What is time-boxing in a meeting?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Giving each agenda item a fixed amount of time and stopping when it runs out — then moving on or explicitly deciding to extend. It stops one topic eating the whole meeting.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Can I set a 60-second or 3-minute timer?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes — tap the 1 min or 3 min preset, or type any number of minutes from 1 to 240 into the custom box and press Set. Short timers are ideal for timed introductions and one-minute standup updates.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Can I use it as a countdown clock to the meeting start?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes. Share your screen a few minutes early with the countdown running, or use it as a break clock in a long session so everyone can see exactly when you resume. Full screen makes it readable from across a meeting room.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Can I show a message like "Meeting starts soon" or "Break"?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes. Type any message into the on-screen message box, or tap one of the quick buttons. The message shows above the countdown, stays visible in full screen, and is included when you copy a link to the timer.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>How do I add time if the discussion runs on?</span><span class="accordion-icon" aria-hidden="true">+</span></button><div class="accordion-content"><p>Press +1 min or +5 min. The countdown carries on from where it is and the finish time updates, so the group can see what the extension costs.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Can I use this timer on Zoom, Teams or Google Meet?</span><span class="accordion-icon" aria-hidden="true">+</span></button><div class="accordion-content"><p>Yes. Open the timer in its own browser tab, start it, then share that tab in the call. There is nothing to install, and it does not connect to your meeting software.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Does it work as a meeting room timer?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>It does. Open it on the room display or cast the full-screen view, and everyone in the room sees the same clock. On a video call, share the browser tab so remote attendees see it too.</p></div></div>
         </div>
       </div>
     </section>
@@ -286,14 +340,14 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
   <script>
     document.getElementById('yr').textContent = new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
-      var totalMs = 5 * 60000, remainingMs = totalMs, startedAt = null, iv = null, chimed = false, baseTitle = document.title;
+      var untilTarget = null, audio = null, wake = null, totalMs = 5 * 60000, remainingMs = totalMs, startedAt = null, iv = null, chimed = false, baseTitle = document.title;
       var clock = document.getElementById('clock'), label = document.getElementById('label'), card = document.getElementById('card');
       var msgIn = document.getElementById('msg'), msgOut = document.getElementById('msg-display'), chimeBox = document.getElementById('chime');
       function fmt(ms) {
@@ -302,9 +356,23 @@
         var str = (h > 0 ? String(h).padStart(2, '0') + ':' : '') + String(m).padStart(2, '0') + ':' + String(ss).padStart(2, '0');
         return (over ? '+' : '') + str;
       }
+      // One audio context, created or resumed on a click so browsers allow the chime later
+      function getAudio() {
+        try {
+          if (!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+          if (audio.state === 'suspended') audio.resume();
+        } catch (e) {}
+        return audio;
+      }
+      function keepAwake(on) {
+        if (!('wakeLock' in navigator)) return;
+        if (on && !wake) navigator.wakeLock.request('screen').then(function (w) { if (startedAt === null) { w.release(); return; } wake = w; w.addEventListener('release', function () { wake = null; }); }, function () {});
+        else if (!on && wake) wake.release();
+      }
+      function hm(d) { return d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); }
       function chime() {
         try {
-          var ctx = new (window.AudioContext || window.webkitAudioContext)();
+          var ctx = getAudio(); if (!ctx) return;
           [0, 0.35, 0.7].forEach(function (t) {
             var o = ctx.createOscillator(), g = ctx.createGain();
             o.frequency.value = 880; o.connect(g); g.connect(ctx.destination);
@@ -322,13 +390,24 @@
         if (rem < 0) {
           card.classList.add('over'); label.textContent = "Time's up — wrap it up or decide to extend";
           if (!chimed && startedAt !== null) { chimed = true; if (chimeBox.checked) chime(); }
-        } else { card.classList.remove('over'); label.textContent = startedAt !== null ? 'Running' : 'Ready'; }
+        } else { card.classList.remove('over'); label.textContent = startedAt !== null ? 'Running' : (remainingMs !== totalMs ? 'Paused' : 'Ready'); }
+        var now = new Date();
+        document.getElementById('now-line').textContent = 'Now ' + hm(now) + (rem > 0 ? ' · ' + (startedAt !== null ? 'ends at ' : 'would end at ') + hm(new Date(now.getTime() + rem)) : '');
         document.title = startedAt !== null ? fmt(rem) + ' · ' + (msgIn.value || 'Meeting Timer') : baseTitle;
       }
-      function setTime(min) { pause(); totalMs = Math.round(min * 60000); remainingMs = totalMs; chimed = false; render(); }
-      function start() { if (startedAt !== null) return; startedAt = Date.now(); iv = setInterval(render, 200); render(); }
-      function pause() { if (startedAt === null) return; remainingMs -= (Date.now() - startedAt); startedAt = null; clearInterval(iv); render(); }
-      function reset() { pause(); remainingMs = totalMs; chimed = false; render(); }
+      function markPreset() { document.querySelectorAll('.preset[data-min]').forEach(function (b) { b.setAttribute('aria-pressed', String(untilTarget === null && +b.getAttribute('data-min') * 60000 === totalMs)); }); }
+      function add(min) { totalMs += min * 60000; remainingMs += min * 60000; if (startedAt === null || remainingMs - (Date.now() - startedAt) > 0) chimed = false; untilTarget = null; markPreset(); render(); }
+      function setTime(min, until) { pause(); untilTarget = until || null; totalMs = Math.round(min * 60000); remainingMs = totalMs; chimed = false; markPreset(); render(); }
+      function start() { if (startedAt !== null) return; startedAt = Date.now(); iv = setInterval(render, 200); keepAwake(true); render(); }
+      function pause() { if (startedAt === null) return; remainingMs -= (Date.now() - startedAt); startedAt = null; clearInterval(iv); keepAwake(false); render(); }
+      function reset() { pause(); if (untilTarget) totalMs = Math.round(minutesUntil(untilTarget) * 60000); remainingMs = totalMs; chimed = false; render(); }
+      function toggleFs() {
+        if (document.fullscreenElement) { document.exitFullscreen(); return; }
+        if (card.classList.contains('fake-fs')) { card.classList.remove('fake-fs'); return; }
+        // iPhone Safari has no element full screen, so fill the viewport instead
+        if (card.requestFullscreen) card.requestFullscreen().catch(function () { card.classList.add('fake-fs'); });
+        else card.classList.add('fake-fs');
+      }
       function setMsg(t) { msgIn.value = t; msgOut.textContent = t; }
       function minutesUntil(hhmm) {
         var p = hhmm.split(':'); if (p.length < 2) return 0;
@@ -338,20 +417,25 @@
       }
       document.querySelectorAll('.preset[data-min]').forEach(function (b) { b.addEventListener('click', function () { setTime(parseInt(b.getAttribute('data-min'))); }); });
       document.getElementById('set-custom').addEventListener('click', function () { var v = parseFloat(document.getElementById('custom-min').value); if (v > 0) setTime(Math.min(v, 240)); });
-      document.getElementById('set-until').addEventListener('click', function () { var v = document.getElementById('until').value; if (v) { setTime(minutesUntil(v)); start(); } });
+      document.getElementById('set-until').addEventListener('click', function () { var v = document.getElementById('until').value; if (v) { getAudio(); setTime(minutesUntil(v), v); start(); } });
       document.querySelectorAll('.chip').forEach(function (b) { b.addEventListener('click', function () { setMsg(b.getAttribute('data-msg')); setTime(parseInt(b.getAttribute('data-min'))); }); });
       msgIn.addEventListener('input', function () { msgOut.textContent = msgIn.value; render(); });
-      document.getElementById('start').addEventListener('click', start);
+      document.getElementById('start').addEventListener('click', function () { getAudio(); start(); });
+      document.getElementById('plus1').addEventListener('click', function () { add(1); });
+      document.getElementById('plus5').addEventListener('click', function () { add(5); });
+      document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && startedAt !== null) keepAwake(true); });
+      setInterval(function () { if (startedAt === null) render(); }, 5000);
       document.getElementById('pause').addEventListener('click', pause);
       document.getElementById('reset').addEventListener('click', reset);
-      document.getElementById('fs').addEventListener('click', function () { if (!document.fullscreenElement) { card.requestFullscreen && card.requestFullscreen(); } else { document.exitFullscreen(); } });
+      document.getElementById('fs').addEventListener('click', function () { toggleFs(); });
+      document.getElementById('exit-fs').addEventListener('click', toggleFs);
       document.addEventListener('keydown', function (e) {
         if (e.code !== 'Space' || /INPUT|TEXTAREA|BUTTON|SELECT/.test(e.target.tagName)) return;
-        e.preventDefault(); if (startedAt === null) start(); else pause();
+        e.preventDefault(); if (startedAt === null) { getAudio(); start(); } else pause();
       });
       document.getElementById('share').addEventListener('click', function () {
-        var btn = this, q = new URLSearchParams(), until = document.getElementById('until').value;
-        if (until) q.set('until', until); else q.set('min', String(Math.round(totalMs / 6000) / 10));
+        var btn = this, q = new URLSearchParams();
+        if (untilTarget) q.set('until', untilTarget); else q.set('min', String(Math.round(totalMs / 6000) / 10));
         if (msgIn.value) q.set('msg', msgIn.value);
         var url = location.origin + location.pathname + '?' + q.toString();
         var done = function () { btn.textContent = '✓ Link copied'; setTimeout(function () { btn.textContent = '🔗 Copy link to this timer'; }, 2000); };
@@ -361,11 +445,11 @@
       (function fromUrl() {
         var q = new URLSearchParams(location.search), m = parseFloat(q.get('min')), u = q.get('until'), t = q.get('msg');
         if (t) setMsg(t.slice(0, 80));
-        if (u && /^\d{1,2}:\d{2}$/.test(u)) { document.getElementById('until').value = u.padStart(5, '0'); setTime(minutesUntil(u)); start(); }
+        if (u && /^([01]?\d|2[0-3]):[0-5]\d$/.test(u)) { document.getElementById('until').value = u.padStart(5, '0'); setTime(minutesUntil(u), u); start(); }
         else if (m > 0) setTime(Math.min(m, 240));
       })();
-      render();
-      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var c = this.nextElementSibling; var i = this.querySelector('.accordion-icon'); var o = !c.classList.contains('active'); c.classList.toggle('active', o); if (i) i.textContent = o ? '−' : '+'; }); });
+      markPreset(); render();
+      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var c = this.nextElementSibling; var i = this.querySelector('.accordion-icon'); var o = !c.classList.contains('active'); c.classList.toggle('active', o); this.setAttribute('aria-expanded', o); if (i) i.textContent = o ? '−' : '+'; }); });
     });
   </script>
 </body>

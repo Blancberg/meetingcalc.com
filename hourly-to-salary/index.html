@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free hourly to salary calculator. Convert any hourly wage into an annual, monthly, weekly, and daily salary instantly. Adjust hours per week and paid time off. No signup.">
+  <meta name="description" content="Convert an hourly wage to annual, monthly, weekly and daily pay. Adjust hours per week and unpaid weeks. Includes a quick reference table. No signup.">
   <meta name="keywords" content="hourly to salary calculator, hourly wage to annual salary, convert hourly to salary, hourly to yearly, what is my annual salary, wage to salary calculator">
   <meta name="theme-color" content="#3366cc">
-  <title>Hourly to Salary Calculator | Convert Hourly Wage to Annual Salary</title>
+  <title>Hourly to Salary Calculator: Convert Wage to Annual</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/hourly-to-salary/">
 
-  <meta property="og:title" content="Hourly to Salary Calculator | Convert Hourly Wage to Annual Salary">
-  <meta property="og:description" content="Convert any hourly wage into an annual, monthly, weekly, or daily salary in seconds. Free, private, no signup.">
+  <meta property="og:title" content="Hourly to Salary Calculator: Convert Wage to Annual">
+  <meta property="og:description" content="Convert an hourly wage to annual, monthly, weekly and daily pay. Adjust hours per week and unpaid weeks. Includes a quick reference table. No signup.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/hourly-to-salary/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hourly to Salary Calculator | Convert Hourly Wage to Annual Salary">
-  <meta name="twitter:description" content="Convert any hourly wage into an annual, monthly, weekly, or daily salary in seconds. Free, private, no signup.">
+  <meta name="twitter:title" content="Hourly to Salary Calculator: Convert Wage to Annual">
+  <meta name="twitter:description" content="Convert an hourly wage to annual, monthly, weekly and daily pay. Adjust hours per week and unpaid weeks. Includes a quick reference table. No signup.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -59,32 +59,7 @@
 
   <!-- Structured Data: FAQ -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How do you convert an hourly wage to an annual salary?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Multiply the hourly rate by the hours worked per week, then by the number of weeks worked per year. For standard full-time work that is 40 hours x 52 weeks = 2,080 hours, so $25 per hour equals $52,000 a year before taxes." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is $20 an hour annually?",
-        "acceptedAnswer": { "@type": "Answer", "text": "At 40 hours per week for 52 weeks (2,080 hours), $20 per hour is about $41,600 per year before taxes." }
-      },
-      {
-        "@type": "Question",
-        "name": "Does this account for paid time off?",
-        "acceptedAnswer": { "@type": "Answer", "text": "It can. By default it assumes you are paid for all 52 weeks. If you toggle paid time off, the annual figure stays the same but reflects fewer actual worked weeks, which is useful when comparing a salaried role to an hourly contract that is not paid for holidays." }
-      },
-      {
-        "@type": "Question",
-        "name": "Is this calculator free and private?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every calculation runs entirely in your browser. Nothing you type is sent to a server, stored, or shared. There is no signup." }
-      }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you convert an hourly wage to an annual salary?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the hourly rate by hours per week, then by weeks worked per year. Standard full-time is 40 × 52 = 2,080 hours, so $25/hour = $52,000/year before taxes."}}, {"@type": "Question", "name": "What is $20 an hour annually?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours per week for 52 weeks (2,080 hours), $20 per hour is about $41,600 per year before taxes."}}, {"@type": "Question", "name": "Does this account for paid time off?", "acceptedAnswer": {"@type": "Answer", "text": "It can. By default it assumes you're paid for all 52 weeks. Toggle the time-off option to reflect fewer paid weeks — useful when comparing a salaried role against an hourly contract with unpaid holidays."}}, {"@type": "Question", "name": "Is this calculator free and private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every calculation runs entirely in your browser. Nothing you type is sent to a server, stored, or shared, and there is no signup."}}]}
   </script>
 
   <style>
@@ -175,6 +150,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -183,12 +182,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -294,19 +294,19 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How do you convert an hourly wage to an annual salary?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How do you convert an hourly wage to an annual salary?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Multiply the hourly rate by hours per week, then by weeks worked per year. Standard full-time is 40 × 52 = 2,080 hours, so $25/hour = $52,000/year before taxes.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>What is $20 an hour annually?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>What is $20 an hour annually?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>At 40 hours per week for 52 weeks (2,080 hours), $20 per hour is about $41,600 per year before taxes.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Does this account for paid time off?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Does this account for paid time off?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>It can. By default it assumes you're paid for all 52 weeks. Toggle the time-off option to reflect fewer paid weeks — useful when comparing a salaried role against an hourly contract with unpaid holidays.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Is this calculator free and private?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Is this calculator free and private?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Yes. Every calculation runs entirely in your browser. Nothing you type is sent to a server, stored, or shared, and there is no signup.</p></div>
           </div>
         </div>
@@ -349,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -375,9 +375,9 @@
       }
       function calc() {
         const c = currency.value;
-        const rate = parseFloat(hourly.value) || 0;
-        const hours = parseFloat(hpw.value) || 0;
-        let weeks = parseFloat(wpy.value) || 0;
+        const rate = Math.max(0, parseFloat(hourly.value) || 0);
+        const hours = Math.max(0, parseFloat(hpw.value) || 0);
+        let weeks = Math.max(0, parseFloat(wpy.value) || 0);
         if (pto.checked) weeks = Math.min(weeks, 50);
         const annual = rate * hours * weeks;
         out.annual.textContent = money(annual, c, 0);
@@ -395,7 +395,7 @@
           const content = this.nextElementSibling;
           const icon = this.querySelector('.accordion-icon');
           const open = !content.classList.contains('active');
-          content.classList.toggle('active', open);
+          content.classList.toggle('active', open); this.setAttribute('aria-expanded', open);
           if (icon) icon.textContent = open ? '−' : '+';
         });
       });

@@ -67,7 +67,7 @@
       }
     },
     "datePublished": "2025-04-25",
-    "dateModified": "2026-09-26",
+    "dateModified": "2026-12-31",
     "mainEntityOfPage": "https://meetingcalc.com/effective-meeting-agendas/"
   }
   </script>
@@ -447,6 +447,30 @@
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/"}, {"@type": "ListItem", "position": 2, "name": "Effective Meeting Agendas", "item": "https://meetingcalc.com/effective-meeting-agendas/"}]}
   </script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <!-- Skip to content for accessibility -->
@@ -456,14 +480,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Calculator</a></li>
-            <li><a href="/#features">Features</a></li>
-            <li><a href="/#how-to">How It Works</a></li>
-            <li><a href="/meeting-optimization/">Optimization Guide</a></li>
-            <li><a href="/remote-meeting-guide/">Remote Meetings</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -477,7 +500,7 @@
     <section class="page-header">
       <div class="container">
         <h1>How to Write a Meeting Agenda</h1>
-        <p style="color: var(--light-text); font-size: 0.9rem; margin-top: 0.5rem;">Updated September 26, 2026 · By the MeetingCalc team</p>
+        <p style="color: var(--light-text); font-size: 0.9rem; margin-top: 0.5rem;">Updated December 31, 2026 · By the MeetingCalc team</p>
         <p>A step-by-step method for writing a meeting agenda that keeps the conversation on track, with templates and examples you can copy today</p>
       </div>
     </section>
@@ -494,7 +517,7 @@
           <li>Put the hardest item first, updates last.</li>
           <li>Send it 24 hours ahead with pre-reads.</li>
         </ol>
-        <p style="margin-top:0.75rem;margin-bottom:0;">Want it done for you? The <a href="/meeting-agenda-template/">free agenda builder</a> fills in times and owners and copies a ready-to-send agenda.</p>
+        <p style="margin-top:0.75rem;margin-bottom:0;">Want it done for you? The <a href="/meeting-agenda-template/">free agenda builder</a> fills in times and owners and copies a ready-to-send agenda. Prefer to start from a finished one? See <a href="/meeting-agenda-examples/">10 meeting agenda examples</a>.</p>
       </div>
       
       <div class="table-of-contents">
@@ -575,7 +598,7 @@
           
           <p><strong>Attention management and focus:</strong></p>
           <ul>
-            <li>The human attention span in meetings begins to wane after 10-18 minutes on a single topic</li>
+            <li>Attention drifts when one topic runs on, so split anything longer than about 20 minutes into parts</li>
             <li>Strategic agenda pacing creates natural attention reset points</li>
             <li>Time-boxing agenda items creates urgency and helps maintain focus</li>
             <li>Starting with high-energy or high-impact items capitalizes on peak attention at the beginning of meetings</li>
@@ -1171,7 +1194,7 @@ FOLLOW-UP: Solution summary and action plan will be distributed by [time/date]
         </div>
       </div>
       <div class="copyright">
-        <p>&copy; <span class="copyright-year">2026</span> MeetingCalc. All rights reserved.</p>
+        <p>&copy; <span class="copyright-year">2027</span> MeetingCalc. All rights reserved.</p>
       </div>
     </div>
   </footer>

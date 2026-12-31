@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free all-hands meeting cost calculator. See what a company-wide all-hands or town hall really costs in salary time per meeting and per year. Adjust headcount, length, and pay.">
+  <meta name="description" content="What does an all-hands or town hall cost? Enter headcount, length, pay rate and frequency to see the cost per meeting and per year. Free, no signup.">
   <meta name="keywords" content="all hands meeting cost, town hall meeting cost calculator, company meeting cost, all-hands cost calculator, cost of company wide meeting, large meeting cost">
   <meta name="theme-color" content="#3366cc">
-  <title>All-Hands Meeting Cost Calculator | What Your Town Hall Costs</title>
+  <title>All-Hands Meeting Cost Calculator (Town Halls Too)</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/all-hands-meeting-cost-calculator/">
 
-  <meta property="og:title" content="All-Hands Meeting Cost Calculator | What Your Town Hall Costs">
-  <meta property="og:description" content="See what a company-wide all-hands really costs in salary time, per meeting and per year. Free, private, no signup.">
+  <meta property="og:title" content="All-Hands Meeting Cost Calculator (Town Halls Too)">
+  <meta property="og:description" content="What does an all-hands or town hall cost? Enter headcount, length, pay rate and frequency to see the cost per meeting and per year. Free, no signup.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/all-hands-meeting-cost-calculator/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="All-Hands Meeting Cost Calculator | What Your Town Hall Costs">
-  <meta name="twitter:description" content="See what a company-wide all-hands really costs in salary time, per meeting and per year. Free, private, no signup.">
+  <meta name="twitter:title" content="All-Hands Meeting Cost Calculator (Town Halls Too)">
+  <meta name="twitter:description" content="What does an all-hands or town hall cost? Enter headcount, length, pay rate and frequency to see the cost per meeting and per year. Free, no signup.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -59,27 +59,7 @@
 
   <!-- Structured Data: FAQ -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How much does an all-hands meeting cost?",
-        "acceptedAnswer": { "@type": "Answer", "text": "A one-hour all-hands for 150 people at an average loaded rate of $70/hour costs about $10,500 in paid time for a single session. Held monthly, that is roughly $126,000 a year — before counting preparation and the focus time lost on either side." }
-      },
-      {
-        "@type": "Question",
-        "name": "Are all-hands meetings worth the cost?",
-        "acceptedAnswer": { "@type": "Answer", "text": "They can be, because alignment, transparency, and culture have real value that is hard to replicate asynchronously. The key is to keep them tight, make the content relevant to most attendees, and record them so people who cannot attend live are not forced to. Use the annual figure to set a quality bar worth that investment." }
-      },
-      {
-        "@type": "Question",
-        "name": "How can we reduce the cost of a large company meeting?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Shorten it, make attendance optional for parts that are not relevant to everyone, record it for async viewing, and move detailed Q&A to written channels. Even trimming a monthly 60-minute all-hands to 40 minutes saves a third of the cost." }
-      }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does an all-hands meeting cost?", "acceptedAnswer": {"@type": "Answer", "text": "A one-hour all-hands for 150 people at a $70/hour loaded rate costs about $10,500 in paid time per session — roughly $126,000 a year if held monthly, before preparation and lost focus time."}}, {"@type": "Question", "name": "Are all-hands meetings worth the cost?", "acceptedAnswer": {"@type": "Answer", "text": "They can be — alignment, transparency, and culture have real value that's hard to replicate asynchronously. Keep them tight, make the content broadly relevant, and record them so non-attendees aren't forced to join live."}}, {"@type": "Question", "name": "How can we reduce the cost of a large company meeting?", "acceptedAnswer": {"@type": "Answer", "text": "Shorten it, make parts optional, record it for async viewing, and move detailed Q&A to written channels. Trimming a monthly 60-minute all-hands to 40 minutes saves a third of the cost."}}]}
   </script>
 
   <style>
@@ -170,6 +150,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -178,12 +182,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -298,15 +303,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How much does an all-hands meeting cost?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How much does an all-hands meeting cost?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>A one-hour all-hands for 150 people at a $70/hour loaded rate costs about $10,500 in paid time per session — roughly $126,000 a year if held monthly, before preparation and lost focus time.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Are all-hands meetings worth the cost?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Are all-hands meetings worth the cost?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>They can be — alignment, transparency, and culture have real value that's hard to replicate asynchronously. Keep them tight, make the content broadly relevant, and record them so non-attendees aren't forced to join live.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How can we reduce the cost of a large company meeting?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How can we reduce the cost of a large company meeting?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Shorten it, make parts optional, record it for async viewing, and move detailed Q&amp;A to written channels. Trimming a monthly 60-minute all-hands to 40 minutes saves a third of the cost.</p></div>
           </div>
         </div>
@@ -349,7 +354,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -373,9 +378,9 @@
       }
       function calc() {
         const c = el.currency.value;
-        const heads = parseInt(el.headcount.value) || 0;
-        const dur = (parseFloat(el.duration.value) || 0) / 60;
-        const rate = parseFloat(el.rate.value) || 0;
+        const heads = Math.max(0, parseInt(el.headcount.value) || 0);
+        const dur = (Math.max(0, parseFloat(el.duration.value) || 0)) / 60;
+        const rate = Math.max(0, parseFloat(el.rate.value) || 0);
         const loaded = parseFloat(el.loaded.value) || 1;
         const per = parseInt(el.frequency.value) || 1;
         const perMeeting = dur * heads * rate * loaded;
@@ -406,7 +411,7 @@
           const content = this.nextElementSibling;
           const icon = this.querySelector('.accordion-icon');
           const open = !content.classList.contains('active');
-          content.classList.toggle('active', open);
+          content.classList.toggle('active', open); this.setAttribute('aria-expanded', open);
           if (icon) icon.textContent = open ? '−' : '+';
         });
       });

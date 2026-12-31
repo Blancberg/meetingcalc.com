@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free remote team meeting cost calculator. See what a video call with your distributed team really costs per meeting and per year in salary time — and what async could save.">
+  <meta name="description" content="See what a video call costs your distributed team per meeting and per year. Set attendees, length, pay rate and frequency. Free, no signup.">
   <meta name="keywords" content="remote team meeting cost calculator, distributed team meeting cost, video call cost calculator, remote meeting cost, zoom meeting cost, cost of remote meetings">
   <meta name="theme-color" content="#3366cc">
-  <title>Remote Team Meeting Cost Calculator | What Your Video Calls Cost</title>
+  <title>Remote Team Meeting Cost Calculator | MeetingCalc</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/remote-team-meeting-cost-calculator/">
 
-  <meta property="og:title" content="Remote Team Meeting Cost Calculator | What Your Video Calls Cost">
-  <meta property="og:description" content="See what a video call with your distributed team really costs per meeting and per year. Free, private, no signup.">
+  <meta property="og:title" content="Remote Team Meeting Cost Calculator | MeetingCalc">
+  <meta property="og:description" content="See what a video call costs your distributed team per meeting and per year. Set attendees, length, pay rate and frequency. Free, no signup.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/remote-team-meeting-cost-calculator/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Remote Team Meeting Cost Calculator | What Your Video Calls Cost">
-  <meta name="twitter:description" content="See what a video call with your distributed team really costs per meeting and per year. Free, private, no signup.">
+  <meta name="twitter:title" content="Remote Team Meeting Cost Calculator | MeetingCalc">
+  <meta name="twitter:description" content="See what a video call costs your distributed team per meeting and per year. Set attendees, length, pay rate and frequency. Free, no signup.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -39,11 +39,7 @@
   { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/" }, { "@type": "ListItem", "position": 2, "name": "Remote Team Meeting Cost Calculator", "item": "https://meetingcalc.com/remote-team-meeting-cost-calculator/" } ] }
   </script>
   <script type="application/ld+json">
-  { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-    { "@type": "Question", "name": "How much does a remote team meeting cost?", "acceptedAnswer": { "@type": "Answer", "text": "A one-hour video call with 8 distributed team members at an average loaded rate of $70/hour costs about $560 in paid time. Held weekly, that's roughly $29,000 a year — and a remote meeting is no cheaper than an in-person one, because the cost is people's time, not the room." } },
-    { "@type": "Question", "name": "Are remote meetings cheaper than in-person ones?", "acceptedAnswer": { "@type": "Answer", "text": "Not in the way that matters. You save on travel and rooms, but the dominant cost of any meeting is the salary time of everyone attending, which is identical whether they're in a room or on a video call. For distributed teams the bigger issue is timing: pulling people into calls outside their working hours adds a hidden cost." } },
-    { "@type": "Question", "name": "How can distributed teams cut meeting costs?", "acceptedAnswer": { "@type": "Answer", "text": "Replace status meetings with async written updates, shrink invite lists to people who act on the outcome, record calls so non-attendees aren't forced to join live, and protect the overlap window for the few conversations that genuinely need to be synchronous." } }
-  ] }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a remote team meeting cost?", "acceptedAnswer": {"@type": "Answer", "text": "A one-hour video call with 8 distributed members at a $70/hour loaded rate costs about $560 in paid time — roughly $29,000 a year if held weekly. A remote meeting is no cheaper than an in-person one, because the cost is people's time, not the room."}}, {"@type": "Question", "name": "Are remote meetings cheaper than in-person ones?", "acceptedAnswer": {"@type": "Answer", "text": "Not in the way that matters. You save on travel and rooms, but the dominant cost is salary time, which is identical on a video call. For distributed teams the bigger issue is timing — pulling people into calls outside their hours adds a hidden cost."}}, {"@type": "Question", "name": "How can distributed teams cut meeting costs?", "acceptedAnswer": {"@type": "Answer", "text": "Replace status meetings with async updates, shrink invite lists, record calls so non-attendees aren't forced to join live, and protect the overlap window for conversations that genuinely need to be synchronous."}}]}
   </script>
 
   <style>
@@ -115,6 +111,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -123,12 +143,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -201,15 +222,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How much does a remote team meeting cost?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How much does a remote team meeting cost?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>A one-hour video call with 8 distributed members at a $70/hour loaded rate costs about $560 in paid time — roughly $29,000 a year if held weekly. A remote meeting is no cheaper than an in-person one, because the cost is people's time, not the room.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Are remote meetings cheaper than in-person ones?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Are remote meetings cheaper than in-person ones?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Not in the way that matters. You save on travel and rooms, but the dominant cost is salary time, which is identical on a video call. For distributed teams the bigger issue is timing — pulling people into calls outside their hours adds a hidden cost.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How can distributed teams cut meeting costs?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How can distributed teams cut meeting costs?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Replace status meetings with async updates, shrink invite lists, record calls so non-attendees aren't forced to join live, and protect the overlap window for conversations that genuinely need to be synchronous.</p></div>
           </div>
         </div>
@@ -252,7 +273,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -264,9 +285,9 @@
       function money(v, c, dp) { try { return new Intl.NumberFormat(undefined, { style:'currency', currency:c, maximumFractionDigits: c==='JPY'?0:(dp===undefined?2:dp) }).format(v); } catch (e) { return (SYM[c]||'$') + v.toFixed(dp===undefined?2:dp); } }
       function calc() {
         var c = g('currency').value;
-        var att = parseInt(g('attendees').value) || 0;
-        var hrs = (parseFloat(g('duration').value) || 0) / 60;
-        var rate = parseFloat(g('rate').value) || 0;
+        var att = Math.max(0, parseInt(g('attendees').value) || 0);
+        var hrs = (Math.max(0, parseFloat(g('duration').value) || 0)) / 60;
+        var rate = Math.max(0, parseFloat(g('rate').value) || 0);
         var loaded = parseFloat(g('loaded').value) || 1;
         var per = parseInt(g('frequency').value) || 1;
         var perMeeting = hrs * att * rate * loaded;
@@ -279,7 +300,7 @@
       }
       g('calc-form').addEventListener('input', calc);
       calc();
-      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var content = this.nextElementSibling; var icon = this.querySelector('.accordion-icon'); var open = !content.classList.contains('active'); content.classList.toggle('active', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
+      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var content = this.nextElementSibling; var icon = this.querySelector('.accordion-icon'); var open = !content.classList.contains('active'); content.classList.toggle('active', open); this.setAttribute('aria-expanded', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
     });
   </script>
 </body>

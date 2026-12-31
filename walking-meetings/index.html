@@ -33,13 +33,13 @@
   </script>
 
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Article", "headline": "Walking Meetings: Benefits and How to Run Them", "description": "The benefits of walking meetings, when they work, and how to run a productive one.", "image": "https://meetingcalc.com/assets/images/og-image.jpg", "author": {"@type": "Organization", "name": "MeetingCalc", "url": "https://meetingcalc.com"}, "publisher": {"@type": "Organization", "name": "MeetingCalc", "logo": {"@type": "ImageObject", "url": "https://meetingcalc.com/assets/images/icon48.png"}}, "datePublished": "2026-06-04", "dateModified": "2026-06-04", "mainEntityOfPage": "https://meetingcalc.com/walking-meetings/"}
+  {"@context": "https://schema.org", "@type": "Article", "headline": "Walking Meetings: Benefits and How to Run Them", "description": "Walking meetings explained: the benefits, when they work best, when to skip them, and a simple guide to running a productive walking 1:1 or small-group meeting.", "image": "https://meetingcalc.com/assets/images/og-image.jpg", "author": {"@type": "Organization", "name": "MeetingCalc", "url": "https://meetingcalc.com"}, "publisher": {"@type": "Organization", "name": "MeetingCalc", "logo": {"@type": "ImageObject", "url": "https://meetingcalc.com/assets/images/icon48.png"}}, "datePublished": "2026-06-04", "dateModified": "2026-12-31", "mainEntityOfPage": "https://meetingcalc.com/walking-meetings/"}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/"}, {"@type": "ListItem", "position": 2, "name": "Walking Meetings", "item": "https://meetingcalc.com/walking-meetings/"}]}
   </script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a walking meeting?", "acceptedAnswer": {"@type": "Answer", "text": "A meeting held while walking instead of sitting. It works best for one-on-ones and small groups of two to three people, where you don't need screens, slides, or detailed note-taking."}}, {"@type": "Question", "name": "What are the benefits of walking meetings?", "acceptedAnswer": {"@type": "Answer", "text": "More daily movement, more candid conversation, sharper thinking for brainstorming, a natural time limit, and a refreshing break from screens. Many people find walking side by side makes difficult conversations easier."}}, {"@type": "Question", "name": "When should you not have a walking meeting?", "acceptedAnswer": {"@type": "Answer", "text": "Avoid them when you need to share a screen or document, take detailed notes, include more than about three people, or discuss sensitive information in public. Weather and accessibility are practical limits too &mdash; keep them optional."}}]}
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a walking meeting?", "acceptedAnswer": {"@type": "Answer", "text": "A meeting held while walking instead of sitting. It works best for one-on-ones and small groups of two to three people, where you don't need screens, slides, or detailed note-taking."}}, {"@type": "Question", "name": "What are the benefits of walking meetings?", "acceptedAnswer": {"@type": "Answer", "text": "More daily movement, more candid conversation, sharper thinking for brainstorming, a natural time limit, and a refreshing break from screens. Many people find walking side by side makes difficult conversations easier."}}, {"@type": "Question", "name": "When should you not have a walking meeting?", "acceptedAnswer": {"@type": "Answer", "text": "Avoid them when you need to share a screen or document, take detailed notes, include more than about three people, or discuss sensitive information in public. Weather and accessibility are practical limits too — keep them optional."}}]}
   </script>
 
   <style>
@@ -117,6 +117,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -125,12 +149,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary &rarr; Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -156,7 +181,7 @@
       <ul>
         <li><strong>More movement</strong> in days otherwise spent sitting, with the health benefits that brings.</li>
         <li><strong>More candid conversation</strong> &mdash; walking side by side, without eye-contact pressure, often loosens people up.</li>
-        <li><strong>Sharper thinking</strong> &mdash; many people find that light exercise helps ideas flow, which suits brainstorming and problem-solving.</li>
+        <li><strong>Sharper thinking</strong> &mdash; in a 2014 Stanford study by Marily Oppezzo and Daniel Schwartz, most people came up with more creative ideas while walking than while sitting. It helped less with questions that have one right answer.</li>
         <li><strong>A natural time limit</strong> &mdash; you can only walk so far, which keeps things from dragging.</li>
         <li><strong>A screen break</strong> that resets focus for the rest of the day.</li>
       </ul>
@@ -171,6 +196,15 @@
         <li>Use a phone to capture action items at the end, or send a short written recap.</li>
         <li>Offer it as an option, not an obligation &mdash; respect accessibility and preferences.</li>
       </ol>
+      <h2>A simple 30-minute walking agenda</h2>
+      <ul>
+        <li><strong>Minutes 0 to 5:</strong> catch up while you leave the building.</li>
+        <li><strong>Minutes 5 to 15:</strong> the main topic, on the way out.</li>
+        <li><strong>Minute 15:</strong> turn around. It is a natural cue to move from discussing to deciding.</li>
+        <li><strong>Minutes 15 to 25:</strong> options and next steps, on the way back.</li>
+        <li><strong>Minutes 25 to 30:</strong> stop, and each person writes down what they agreed to do.</li>
+      </ul>
+      <p><strong>Remote?</strong> Both people can walk with headphones on an audio-only call. Mute in traffic or wind, and agree beforehand that neither of you needs to see a screen.</p>
       <p>For more ways to make meetings better, see our <a href="/meeting-optimization/">meeting optimization guide</a> and <a href="/one-on-one-meetings/">one-on-one meetings guide</a>.</p>
     </div>
 
@@ -179,15 +213,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>What is a walking meeting?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>What is a walking meeting?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>A meeting held while walking instead of sitting. It works best for one-on-ones and small groups of two to three people, where you don't need screens, slides, or detailed note-taking.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>What are the benefits of walking meetings?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>What are the benefits of walking meetings?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>More daily movement, more candid conversation, sharper thinking for brainstorming, a natural time limit, and a refreshing break from screens. Many people find walking side by side makes difficult conversations easier.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>When should you not have a walking meeting?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>When should you not have a walking meeting?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Avoid them when you need to share a screen or document, take detailed notes, include more than about three people, or discuss sensitive information in public. Weather and accessibility are practical limits too &mdash; keep them optional.</p></div>
           </div>
         </div>
@@ -230,13 +264,13 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
   <script>
     document.getElementById('yr').textContent = new Date().getFullYear();
-    document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var content = this.nextElementSibling; var icon = this.querySelector('.accordion-icon'); var open = !content.classList.contains('active'); content.classList.toggle('active', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
+    document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var content = this.nextElementSibling; var icon = this.querySelector('.accordion-icon'); var open = !content.classList.contains('active'); content.classList.toggle('active', open); this.setAttribute('aria-expanded', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
   </script>
 </body>
 </html>

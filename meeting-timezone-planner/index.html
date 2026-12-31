@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free time zone meeting planner. Pick a meeting time and see it instantly in every team member's time zone, with a working-hours indicator so you can find a slot that's fair for everyone.">
+  <meta name="description" content="Compare a meeting time across time zones on any date. See who is in working hours, get the fairest start times, and copy a summary. Daylight saving included.">
   <meta name="keywords" content="time zone meeting planner, meeting time zone converter, working hours overlap, world clock meeting planner, schedule across time zones, best meeting time across time zones">
   <meta name="theme-color" content="#3366cc">
-  <title>Time Zone Meeting Planner | Find a Fair Meeting Time</title>
+  <title>Time Zone Meeting Planner: Find a Fair Time</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/meeting-timezone-planner/">
 
-  <meta property="og:title" content="Time Zone Meeting Planner | Find a Fair Meeting Time">
-  <meta property="og:description" content="See a meeting time in every team member's time zone, with a working-hours indicator. Free, no signup.">
+  <meta property="og:title" content="Time Zone Meeting Planner: Find a Fair Time">
+  <meta property="og:description" content="Compare a meeting time across time zones on any date. See who is in working hours, get the fairest start times, and copy a summary. Daylight saving included.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/meeting-timezone-planner/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Time Zone Meeting Planner | Find a Fair Meeting Time">
-  <meta name="twitter:description" content="See a meeting time in every team member's time zone, with a working-hours indicator. Free, no signup.">
+  <meta name="twitter:title" content="Time Zone Meeting Planner: Find a Fair Time">
+  <meta name="twitter:description" content="Compare a meeting time across time zones on any date. See who is in working hours, get the fairest start times, and copy a summary. Daylight saving included.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -39,11 +39,7 @@
   { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/" }, { "@type": "ListItem", "position": 2, "name": "Time Zone Meeting Planner", "item": "https://meetingcalc.com/meeting-timezone-planner/" } ] }
   </script>
   <script type="application/ld+json">
-  { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-    { "@type": "Question", "name": "How do I find a fair meeting time across time zones?", "acceptedAnswer": { "@type": "Answer", "text": "Pick a candidate time and check it against each participant's local time. A fair slot falls inside everyone's working hours; when no such overlap exists, rotate the inconvenient time between regions and record the meeting for anyone who can't attend live." } },
-    { "@type": "Question", "name": "Does this planner handle daylight saving time?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It uses your browser's built-in time-zone database, which accounts for daylight saving in each region automatically, so the local times shown are accurate for today's date." } },
-    { "@type": "Question", "name": "Is the time zone planner free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, completely free with no signup. Everything runs in your browser; nothing you enter is sent anywhere." } }
-  ] }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I find a fair meeting time across time zones?", "acceptedAnswer": {"@type": "Answer", "text": "Pick a candidate time and check it against each participant's local time. A fair slot falls inside everyone's working hours; when none exists, rotate the inconvenient time between regions and record the meeting for anyone who can't attend live."}}, {"@type": "Question", "name": "Does this planner handle daylight saving time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It uses the time zone data built into your browser and applies the rules for the date you choose, so a meeting in July and one in January can show different gaps."}}, {"@type": "Question", "name": "Is the time zone planner free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free with no signup. Everything runs in your browser; nothing you enter is sent anywhere."}}]}
   </script>
 
   <style>
@@ -68,15 +64,23 @@
     .hero p { font-size: 1.1rem; color: var(--light-text); max-width: 720px; margin: 0 auto; }
     .wrap { max-width: 820px; margin: 2rem auto; padding: 0 1rem; }
     .panel { background: var(--secondary); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
-    .base-row { display: grid; grid-template-columns: 2fr 1fr; gap: 0.75rem; margin-bottom: 1.25rem; }
-    @media (max-width: 560px) { .base-row { grid-template-columns: 1fr; } }
+    .base-row { display: grid; grid-template-columns: 2fr 1.3fr 1fr 1fr; gap: 0.75rem; margin-bottom: 1.25rem; }
+    .zlabel { font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3rem; }
+    .best { margin-top: 1.25rem; border-top: 1px solid var(--border); padding-top: 1rem; }
+    .best h2 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .best ul { list-style: none; display: grid; gap: 0.5rem; }
+    .best button, .share-row button { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 0.9rem; font-size: 0.95rem; cursor: pointer; text-align: left; width: 100%; }
+    .best button:hover, .share-row button:hover { border-color: var(--primary); }
+    .share-row { display: flex; gap: 0.6rem; margin-top: 1rem; flex-wrap: wrap; }
+    .share-row button { width: auto; font-weight: 600; }
+    @media (max-width: 700px) { .base-row { grid-template-columns: 1fr 1fr; } .base-row > div:first-child { grid-column: 1 / -1; } .zrow { padding: 0.6rem; gap: 0.5rem; } .zrow .ztime .big { font-size: 1rem; } }
     label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3rem; }
-    select, input[type=time] { width: 100%; padding: 0.6rem; border: 1px solid var(--border); border-radius: 4px; font-size: 1rem; background: var(--surface); color: var(--text); }
+    select, input[type=time], input[type=date] { width: 100%; padding: 0.6rem; border: 1px solid var(--border); border-radius: 4px; font-size: 1rem; background: var(--surface); color: var(--text); }
     .zrow { display: flex; align-items: center; gap: 0.75rem; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 0.6rem; }
     .zrow .dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
     .zrow .zsel { flex: 1 1 auto; min-width: 0; }
     .zrow .zsel select { border: none; background: transparent; padding: 0.2rem 0; font-weight: 600; }
-    .zrow .ztime { text-align: right; font-variant-numeric: tabular-nums; }
+    .zrow .ztime { flex-shrink: 0; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
     .zrow .ztime .big { font-size: 1.2rem; font-weight: 700; }
     .zrow .ztime .day { font-size: 0.78rem; color: var(--light-text); }
     .zrow .del { background: none; border: none; color: var(--light-text); cursor: pointer; font-size: 1.1rem; }
@@ -113,6 +117,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -121,12 +149,15 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav><ul>
-          <li><a href="/#calculator">Meeting Cost</a></li>
-          <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-          <li><a href="/resources/">Resources</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-        </ul></nav>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
+          </ul>
+        </nav>
       </div>
     </div>
   </header>
@@ -137,7 +168,7 @@
     <section class="hero">
       <div class="container">
         <h1>Time Zone Meeting Planner</h1>
-        <p>Pick a meeting time and instantly see it in everyone's time zone, with a colour that tells you whose day it lands in. Find a slot that's fair for the whole team. Free, private, no signup.</p>
+        <p>Pick a date and time and see it in everyone's time zone, with a colour showing whose working day it lands in. The planner also suggests the fairest start times. Free, with no signup.</p>
       </div>
     </section>
 
@@ -149,24 +180,37 @@
             <select id="base-zone"></select>
           </div>
           <div>
-            <label for="base-time">Meeting time</label>
+            <label for="base-date">Date</label>
+            <input type="date" id="base-date">
+          </div>
+          <div>
+            <label for="base-time">Start time</label>
             <input type="time" id="base-time" value="10:00">
           </div>
+          <div>
+            <label for="length">Length</label>
+            <select id="length"><option value="15">15 min</option><option value="30" selected>30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option><option value="120">2 hours</option></select>
+          </div>
         </div>
-        <label>Participants' time zones</label>
-        <div id="zones"></div>
+        <p class="zlabel" id="zones-label">Participants' time zones</p>
+        <div id="zones" role="group" aria-labelledby="zones-label"></div>
         <button type="button" class="add-btn" id="add">+ Add a location</button>
         <div class="legend">
           <span style="color:var(--green)">Working hours (9–5)</span>
           <span style="color:var(--amber)">Early / late (7–9, 5–8)</span>
-          <span style="color:var(--red)">Outside hours</span>
+          <span style="color:var(--red)">Outside hours or weekend</span>
         </div>
+        <div class="best"><h2>Fairest start times on this date</h2><p id="best-note" style="font-size:0.9rem;color:var(--light-text);margin-bottom:0.6rem;"></p><ul id="best"></ul></div>
+        <div class="share-row"><button type="button" id="copy-times">Copy times as text</button><button type="button" id="copy-link">Copy link to this plan</button></div>
       </div>
     </div>
 
     <div class="prose">
       <h2>How to find a fair meeting time</h2>
-      <p>Move the meeting time until the dots turn green for as many people as possible. A green dot means the meeting lands in that person's normal working hours; amber is an early start or late finish; red is genuinely outside their day. The goal is a slot inside everyone's overlap &mdash; and when no overlap exists, to share the inconvenience fairly rather than always pushing it onto the same region.</p>
+      <p>Add a row for each place your team works, choose a date and length, then check the <strong>fairest start times</strong> list. The planner tries every half hour of that day and ranks the slots by who would be pushed outside normal hours. Select one to apply it.</p>
+      <p>Green means the whole meeting fits between 9:00 and 17:00 for that person. Amber is an early start or late finish (7:00 to 20:00). Red is outside those hours or on a Saturday or Sunday. If every suggestion still contains red, there is no comfortable shared time, and the fair answer is to take turns.</p>
+      <h2>Check the date, not just the time</h2>
+      <p>The gap between two cities is not fixed. The US and Canada, the UK and the EU change their clocks on different dates in spring and autumn, and many countries, including India, Japan and Singapore, don't change at all. In 2027 US clocks go forward on 14 March and UK and EU clocks on 28 March, so New York and London are four hours apart instead of five for those two weeks. For a recurring call, test one date in January, one in late March and one in July.</p>
       <p>When there's no good shared time at all, rotate which region takes the awkward slot, record the session, and lean on writing. Our guide to <a href="/meetings-across-time-zones/">running meetings across time zones</a> goes deeper, and <a href="/async-vs-meetings/">async vs meetings</a> covers when you can skip the live call entirely.</p>
       <h2>Remember the meeting still costs money</h2>
       <p>Whatever time you pick, the meeting bills everyone's salary. See what a cross-timezone sync costs with the <a href="/remote-team-meeting-cost-calculator/">remote team meeting cost calculator</a>.</p>
@@ -176,9 +220,9 @@
       <div class="container">
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>How do I find a fair meeting time across time zones?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Pick a candidate time and check it against each participant's local time. A fair slot falls inside everyone's working hours; when none exists, rotate the inconvenient time between regions and record the meeting for anyone who can't attend live.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Does this planner handle daylight saving time?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes. It uses your browser's built-in time-zone database, which accounts for daylight saving in each region automatically, so the local times shown are accurate for today.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Is the time zone planner free?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes, completely free with no signup. Everything runs in your browser; nothing you enter is sent anywhere.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>How do I find a fair meeting time across time zones?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Pick a candidate time and check it against each participant's local time. A fair slot falls inside everyone's working hours; when none exists, rotate the inconvenient time between regions and record the meeting for anyone who can't attend live.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Does this planner handle daylight saving time?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes. It uses the time zone data built into your browser and applies the rules for the date you choose, so a meeting in July and one in January can show different gaps.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Is the time zone planner free?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Yes, completely free with no signup. Everything runs in your browser; nothing you enter is sent anywhere.</p></div></div>
         </div>
       </div>
     </section>
@@ -219,7 +263,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -227,77 +271,135 @@
     document.getElementById('yr').textContent = new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
       var ZONES = [
-        ['Pacific (Los Angeles)', 'America/Los_Angeles'],
-        ['Mountain (Denver)', 'America/Denver'],
-        ['Central (Chicago)', 'America/Chicago'],
-        ['Eastern (New York)', 'America/New_York'],
-        ['São Paulo', 'America/Sao_Paulo'],
-        ['London', 'Europe/London'],
-        ['Berlin / Paris', 'Europe/Berlin'],
-        ['Cairo', 'Africa/Cairo'],
-        ['Dubai', 'Asia/Dubai'],
-        ['India (Kolkata)', 'Asia/Kolkata'],
-        ['Singapore', 'Asia/Singapore'],
-        ['Tokyo', 'Asia/Tokyo'],
-        ['Sydney', 'Australia/Sydney'],
-        ['Auckland', 'Pacific/Auckland']
+        ['Honolulu', 'Pacific/Honolulu'], ['Anchorage', 'America/Anchorage'],
+        ['Los Angeles / Vancouver (Pacific)', 'America/Los_Angeles'], ['Phoenix (Arizona)', 'America/Phoenix'], ['Denver (Mountain)', 'America/Denver'],
+        ['Chicago (Central)', 'America/Chicago'], ['Mexico City', 'America/Mexico_City'], ['New York / Toronto (Eastern)', 'America/New_York'],
+        ['Bogotá / Lima', 'America/Bogota'], ['Santiago', 'America/Santiago'], ['Buenos Aires', 'America/Argentina/Buenos_Aires'], ['São Paulo', 'America/Sao_Paulo'],
+        ['UTC', 'UTC'], ['London / Dublin', 'Europe/London'], ['Lisbon', 'Europe/Lisbon'], ['Lagos', 'Africa/Lagos'],
+        ['Berlin / Paris / Madrid', 'Europe/Berlin'], ['Johannesburg', 'Africa/Johannesburg'], ['Cairo', 'Africa/Cairo'], ['Athens / Helsinki', 'Europe/Athens'],
+        ['Tel Aviv', 'Asia/Jerusalem'], ['Istanbul', 'Europe/Istanbul'], ['Nairobi', 'Africa/Nairobi'], ['Riyadh', 'Asia/Riyadh'], ['Dubai', 'Asia/Dubai'],
+        ['Karachi', 'Asia/Karachi'], ['India (all)', 'Asia/Kolkata'], ['Dhaka', 'Asia/Dhaka'], ['Bangkok / Ho Chi Minh City', 'Asia/Bangkok'], ['Jakarta', 'Asia/Jakarta'],
+        ['Singapore', 'Asia/Singapore'], ['Manila', 'Asia/Manila'], ['Beijing / Shanghai', 'Asia/Shanghai'], ['Hong Kong', 'Asia/Hong_Kong'], ['Perth', 'Australia/Perth'],
+        ['Seoul', 'Asia/Seoul'], ['Tokyo', 'Asia/Tokyo'], ['Adelaide', 'Australia/Adelaide'], ['Brisbane', 'Australia/Brisbane'], ['Sydney / Melbourne', 'Australia/Sydney'], ['Auckland', 'Pacific/Auckland']
       ];
-      function tzOffsetMin(tz, date) {
-        var dtf = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' });
-        var p = {}; dtf.formatToParts(date).forEach(function (x) { p[x.type] = x.value; });
-        var asUTC = Date.UTC(p.year, p.month - 1, p.day, p.hour === '24' ? 0 : p.hour, p.minute, p.second);
-        return (asUTC - date.getTime()) / 60000;
+      function $(id) { return document.getElementById(id); }
+      function pad(n) { return String(n).padStart(2, '0'); }
+      /* --- time maths --- */
+      var dtfs = {};
+      function wall(tz, ms) {
+        var f = dtfs[tz] || (dtfs[tz] = new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }));
+        var p = {}; f.formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = +x.value; });
+        return { y: p.year, m: p.month, d: p.day, hh: p.hour % 24, mm: p.minute, asUTC: Date.UTC(p.year, p.month - 1, p.day, p.hour % 24, p.minute, p.second) };
       }
-      function optionsHtml(sel) { return ZONES.map(function (z) { return '<option value="' + z[1] + '"' + (z[1] === sel ? ' selected' : '') + '>' + z[0] + '</option>'; }).join(''); }
-      var baseSel = document.getElementById('base-zone');
-      baseSel.innerHTML = optionsHtml('');
-      var guess = (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'America/New_York';
-      if (ZONES.some(function (z) { return z[1] === guess; })) baseSel.value = guess; else baseSel.value = 'America/New_York';
+      function offsetMs(tz, ms) { return wall(tz, ms).asUTC - Math.floor(ms / 1000) * 1000; }
+      // Local wall time in tz -> UTC instant. Two passes, so times close to a clock change are right.
+      function toInstant(tz, y, m, d, hh, mm) {
+        var guess = Date.UTC(y, m - 1, d, hh, mm), t = guess - offsetMs(tz, guess);
+        return guess - offsetMs(tz, t);
+      }
+      function dayDiff(a, b) { return Math.round((Date.UTC(a.y, a.m - 1, a.d) - Date.UTC(b.y, b.m - 1, b.d)) / 86400000); }
+      // 0 = inside 9-17, 1 = inside 7-20, 2 = outside or weekend
+      function status(tz, ms, len) {
+        var w = wall(tz, ms), dow = new Date(Date.UTC(w.y, w.m - 1, w.d)).getUTCDay(), s = w.hh * 60 + w.mm, e = s + len;
+        if (dow === 0 || dow === 6) return 2;
+        if (s >= 540 && e <= 1020) return 0;
+        if (s >= 420 && e <= 1200) return 1;
+        return 2;
+      }
+      function bestSlots(baseTz, date, zones, len) {
+        var out = [];
+        for (var i = 0; i < 48; i++) {
+          var ms = toInstant(baseTz, date[0], date[1], date[2], Math.floor(i / 2), (i % 2) * 30);
+          var st = zones.map(function (z) { return status(z, ms, len); });
+          // distance of the slot from midday, so ties go to the least extreme hours
+          var pull = zones.reduce(function (a, z) { var w = wall(z, ms), x = Math.abs(w.hh * 60 + w.mm + len / 2 - 780); return a + x * x; }, 0);
+          out.push({ hh: Math.floor(i / 2), mm: (i % 2) * 30, ms: ms, green: st.filter(function (x) { return x === 0; }).length, red: st.filter(function (x) { return x === 2; }).length, amber: st.filter(function (x) { return x === 1; }).length, pull: pull });
+        }
+        return out.sort(function (a, b) { return a.red - b.red || a.amber - b.amber || a.pull - b.pull; }).slice(0, 3);
+      }
+      /* --- end time maths --- */
+      function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+      function valid(tz) { try { new Intl.DateTimeFormat('en-US', { timeZone: tz }); return true; } catch (e) { return false; } }
+      function known(tz) { return ZONES.some(function (z) { return z[1] === tz; }); }
+      function ensure(tz) { if (!known(tz)) ZONES.push([tz.split('/').pop().replace(/_/g, ' '), tz]); }
+      function optionsHtml(sel) { return ZONES.map(function (z) { return '<option value="' + esc(z[1]) + '"' + (z[1] === sel ? ' selected' : '') + '>' + esc(z[0]) + '</option>'; }).join(''); }
+      function nameOf(tz) { for (var i = 0; i < ZONES.length; i++) if (ZONES[i][1] === tz) return ZONES[i][0]; return tz; }
 
-      var zonesEl = document.getElementById('zones');
+      var q = new URLSearchParams(location.search), zonesEl = $('zones'), baseSel = $('base-zone');
+      var guess = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if (!guess || !valid(guess)) guess = 'America/New_York';
+      if (guess === 'Asia/Calcutta') guess = 'Asia/Kolkata';
+      var base = q.get('from') && valid(q.get('from')) ? q.get('from') : guess;
+      var shared = (q.get('to') || '').split(',').filter(function (z) { return z && valid(z); }).slice(0, 12);
+      ensure(base); shared.forEach(ensure);
+      baseSel.innerHTML = optionsHtml(base);
+      var today = wall(base, Date.now());
+      $('base-date').value = /^\d{4}-\d{2}-\d{2}$/.test(q.get('date') || '') ? q.get('date') : today.y + '-' + pad(today.m) + '-' + pad(today.d);
+      if (/^([01]\d|2[0-3]):[0-5]\d$/.test(q.get('time') || '')) $('base-time').value = q.get('time');
+      if (Array.from($('length').options).some(function (o) { return o.value === q.get('len'); })) $('length').value = q.get('len');
+
       function addZone(sel) {
         var div = document.createElement('div');
         div.className = 'zrow';
-        div.innerHTML = '<span class="dot"></span><span class="zsel"><select>' + optionsHtml(sel) + '</select></span><span class="ztime"><div class="big">--:--</div><div class="day"></div></span><button type="button" class="del" aria-label="Remove">×</button>';
+        div.innerHTML = '<span class="dot" role="img"></span><span class="zsel"><select aria-label="Participant time zone">' + optionsHtml(sel) + '</select></span><span class="ztime"><span class="big" style="display:block">--:--</span><span class="day" style="display:block"></span></span><button type="button" class="del" aria-label="Remove this location">×</button>';
         div.querySelector('select').addEventListener('change', render);
-        div.querySelector('.del').addEventListener('click', function () { div.remove(); render(); });
+        div.querySelector('.del').addEventListener('click', function () { div.remove(); render(); $('add').focus(); });
         zonesEl.appendChild(div);
       }
-      function statusColor(h) {
-        if (h >= 9 && h < 17) return 'var(--green)';
-        if ((h >= 7 && h < 9) || (h >= 17 && h < 20)) return 'var(--amber)';
-        return 'var(--red)';
+      function state() {
+        var d = ($('base-date').value || '').split('-').map(Number), t = ($('base-time').value || '10:00').split(':').map(Number);
+        if (d.length !== 3 || !d[0]) { var n = wall(baseSel.value, Date.now()); d = [n.y, n.m, n.d]; }
+        return { tz: baseSel.value, date: d, hh: t[0], mm: t[1], len: +$('length').value, zones: Array.from(zonesEl.querySelectorAll('select')).map(function (s) { return s.value; }) };
+      }
+      var COLORS = ['var(--green)', 'var(--amber)', 'var(--red)'], WORDS = ['Working hours', 'Early or late', 'Outside hours or weekend'];
+      function dayText(tz, ms, baseWall) {
+        var w = wall(tz, ms), n = dayDiff(w, baseWall);
+        return new Intl.DateTimeFormat('en-GB', { timeZone: tz, weekday: 'short', day: 'numeric', month: 'short' }).format(new Date(ms)) + (n > 0 ? ' (next day)' : n < 0 ? ' (previous day)' : '');
       }
       function render() {
-        var baseTz = baseSel.value;
-        var t = document.getElementById('base-time').value || '10:00';
-        var hh = parseInt(t.split(':')[0]) || 0, mm = parseInt(t.split(':')[1]) || 0;
-        // today's date in the base zone
-        var now = new Date();
-        var bp = {}; new Intl.DateTimeFormat('en-US', { timeZone: baseTz, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(now).forEach(function (x) { bp[x.type] = x.value; });
-        var baseWallUTC = Date.UTC(bp.year, bp.month - 1, bp.day, hh, mm, 0);
-        var instant = new Date(baseWallUTC - tzOffsetMin(baseTz, new Date(baseWallUTC)) * 60000);
-        var baseDayNum = new Date(Date.UTC(bp.year, bp.month - 1, bp.day)).getUTCDate();
+        var s = state(), ms = toInstant(s.tz, s.date[0], s.date[1], s.date[2], s.hh, s.mm), bw = wall(s.tz, ms);
         zonesEl.querySelectorAll('.zrow').forEach(function (row) {
-          var tz = row.querySelector('select').value;
-          var parts = {}; new Intl.DateTimeFormat('en-US', { timeZone: tz, hour12: false, weekday: 'short', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(instant).forEach(function (x) { parts[x.type] = x.value; });
-          var hourNum = parseInt(parts.hour === '24' ? '0' : parts.hour);
-          row.querySelector('.big').textContent = (parts.hour === '24' ? '00' : parts.hour) + ':' + parts.minute;
-          var dn = parseInt(parts.day);
-          var dayLabel = parts.weekday;
-          if (dn > baseDayNum || (baseDayNum > 27 && dn < 5 && dn !== baseDayNum)) dayLabel += ' (next day)';
-          else if (dn < baseDayNum || (dn > 27 && baseDayNum < 5)) dayLabel += ' (prev day)';
-          row.querySelector('.day').textContent = dayLabel;
-          row.querySelector('.dot').style.background = statusColor(hourNum);
+          var tz = row.querySelector('select').value, a = wall(tz, ms), b = wall(tz, ms + s.len * 60000), st = status(tz, ms, s.len);
+          row.querySelector('.big').textContent = pad(a.hh) + ':' + pad(a.mm) + '–' + pad(b.hh) + ':' + pad(b.mm);
+          row.querySelector('.day').textContent = dayText(tz, ms, bw);
+          var dot = row.querySelector('.dot'); dot.style.background = COLORS[st]; dot.setAttribute('aria-label', WORDS[st]); dot.title = WORDS[st];
+        });
+        var list = $('best'); list.innerHTML = '';
+        if (!s.zones.length) { $('best-note').textContent = 'Add at least one location to get suggestions.'; return; }
+        var all = [s.tz].concat(s.zones).filter(function (z, i, arr) { return arr.indexOf(z) === i; });
+        var best = bestSlots(s.tz, s.date, all, s.len);
+        $('best-note').textContent = best[0].red ? 'No time that day avoids unsocial hours or a weekend for everyone. These are the least bad options.' : best[0].amber ? 'Everyone can join between 7:00 and 20:00 local time.' : 'These fit inside 9:00 to 17:00 for everyone.';
+        best.forEach(function (o) {
+          var li = document.createElement('li'), btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = pad(o.hh) + ':' + pad(o.mm) + ' ' + nameOf(s.tz) + ' · ' + o.green + ' in working hours' + (o.amber ? ', ' + o.amber + ' early or late' : '') + (o.red ? ', ' + o.red + ' outside' : '');
+          btn.addEventListener('click', function () { $('base-time').value = pad(o.hh) + ':' + pad(o.mm); render(); });
+          li.appendChild(btn); list.appendChild(li);
         });
       }
-      document.getElementById('add').addEventListener('click', function () { addZone('Europe/London'); render(); });
+      function copy(btn, text) {
+        var old = btn.getAttribute('data-label') || btn.textContent; btn.setAttribute('data-label', old);
+        var ok = function () { btn.textContent = '✓ Copied'; setTimeout(function () { btn.textContent = old; }, 2000); };
+        if (navigator.clipboard) navigator.clipboard.writeText(text).then(ok, function () { prompt('Copy this:', text); }); else prompt('Copy this:', text);
+      }
+      $('copy-times').addEventListener('click', function () {
+        var s = state(), ms = toInstant(s.tz, s.date[0], s.date[1], s.date[2], s.hh, s.mm), bw = wall(s.tz, ms);
+        copy(this, 'Meeting (' + s.len + ' min)\n' + [s.tz].concat(s.zones).filter(function (z, i, arr) { return arr.indexOf(z) === i; }).map(function (z) { var w = wall(z, ms); return nameOf(z) + ': ' + pad(w.hh) + ':' + pad(w.mm) + ', ' + dayText(z, ms, bw); }).join('\n'));
+      });
+      $('copy-link').addEventListener('click', function () {
+        var s = state();
+        copy(this, location.origin + location.pathname + '?' + new URLSearchParams({ from: s.tz, to: s.zones.join(','), date: s.date[0] + '-' + pad(s.date[1]) + '-' + pad(s.date[2]), time: pad(s.hh) + ':' + pad(s.mm), len: s.len }).toString());
+      });
+      $('add').addEventListener('click', function () {
+        var used = state().zones.concat(baseSel.value), next = ['America/New_York', 'Europe/London', 'Asia/Kolkata', 'Asia/Singapore', 'Australia/Sydney', 'America/Los_Angeles'].filter(function (z) { return used.indexOf(z) < 0; })[0] || 'UTC';
+        addZone(next); render();
+      });
       baseSel.addEventListener('change', render);
-      document.getElementById('base-time').addEventListener('input', render);
-      addZone('America/New_York'); addZone('Europe/London'); addZone('Asia/Singapore');
+      ['base-time', 'base-date', 'length'].forEach(function (id) { $(id).addEventListener('input', render); });
+      (shared.length ? shared : ['America/New_York', 'Europe/London', 'Asia/Singapore'].filter(function (z) { return z !== base; })).forEach(addZone);
       render();
 
-      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var c = this.nextElementSibling; var i = this.querySelector('.accordion-icon'); var o = !c.classList.contains('active'); c.classList.toggle('active', o); if (i) i.textContent = o ? '−' : '+'; }); });
+      document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var c = this.nextElementSibling; var i = this.querySelector('.accordion-icon'); var o = !c.classList.contains('active'); c.classList.toggle('active', o); this.setAttribute('aria-expanded', o); if (i) i.textContent = o ? '−' : '+'; }); });
     });
   </script>
 </body>

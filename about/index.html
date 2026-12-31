@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="About MeetingCalc — a free, privacy-first suite of meeting cost calculators and guides that help teams put a real number on their time and run better meetings.">
+  <meta name="description" content="About MeetingCalc — a free suite of meeting cost calculators and guides that help teams put a real number on their time and run better meetings.">
   <meta name="keywords" content="about meetingcalc, meeting cost calculator, who made meetingcalc, free meeting tools">
   <meta name="theme-color" content="#3366cc">
   <title>About MeetingCalc | Free Meeting Cost Tools &amp; Guides</title>
@@ -13,14 +13,14 @@
   <link rel="canonical" href="https://meetingcalc.com/about/">
 
   <meta property="og:title" content="About MeetingCalc | Free Meeting Cost Tools &amp; Guides">
-  <meta property="og:description" content="A free, privacy-first suite of meeting cost calculators and guides that help teams put a real number on their time.">
+  <meta property="og:description" content="A free suite of meeting cost calculators and guides that help teams put a real number on their time.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/about/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About MeetingCalc">
-  <meta name="twitter:description" content="A free, privacy-first suite of meeting cost calculators and guides.">
+  <meta name="twitter:description" content="A free suite of meeting cost calculators and guides.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -111,6 +111,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -119,12 +143,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -139,7 +164,7 @@
     <section class="hero">
       <div class="container">
         <h1>About MeetingCalc</h1>
-        <p>We build free, privacy-first tools that help teams see what their meetings actually cost — and run fewer, better ones.</p>
+        <p>We build free, tools that help teams see what their meetings actually cost — and run fewer, better ones.</p>
       </div>
     </section>
 
@@ -163,7 +188,7 @@
       <p>The core formula is simple: <strong>cost = length (hours) × attendees × loaded hourly rate</strong>. The "loaded" rate adds benefits, taxes, and overhead on top of base salary — typically 1.25× to 1.4× — so the number reflects the true cost to the business. Recurring meetings multiply that by how often they happen across the year. Everything is an estimate, but a useful one for making decisions.</p>
 
       <h2>Privacy &amp; how we're funded</h2>
-      <p>MeetingCalc is free and supported by advertising. We don't sell data — in fact, the calculators don't send your inputs anywhere at all. For the full details, see our <a href="/privacy/">privacy policy</a> and <a href="/terms/">terms of use</a>.</p>
+      <p>MeetingCalc is free and supported by advertising. The numbers you type into the calculators stay in your browser. Like most ad-funded sites, we use Google Analytics to count visits and Google AdSense to show ads, and both use cookies. For the full details, see our <a href="/privacy/">privacy policy</a> and <a href="/terms/">terms of use</a>.</p>
 
       <h2>Get in touch</h2>
       <p>Have feedback, a correction, or an idea for a tool you'd like to see? We'd love to hear it — reach us via the details on our <a href="/privacy/#contact">contact section</a>.</p>
@@ -204,7 +229,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 

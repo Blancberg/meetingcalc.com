@@ -147,9 +147,9 @@
         annual = document.getElementById('cost-annual'),
         annualLabel = document.getElementById('annual-label');
     function calc() {
-      var dur = (parseInt(d.value) || 0) / 60;
-      var att = parseInt(a.value) || 0;
-      var rate = parseFloat(r.value) || 0;
+      var dur = (Math.max(0, parseInt(d.value) || 0)) / 60;
+      var att = Math.max(0, parseInt(a.value) || 0);
+      var rate = Math.max(0, parseFloat(r.value) || 0);
       var loaded = parseFloat(m.value) || 1;
       var per = parseInt(f.value) || 1;
       var s = dur * att * rate * loaded;

@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free weekly meeting cost calculator. See what your recurring weekly team meeting costs per session, per month, and per year in salary time. Adjust attendees, length, and pay.">
+  <meta name="description" content="See what a recurring weekly meeting costs per session, month, quarter and year. Set attendees, length, pay rate and weeks per year. Free, no signup.">
   <meta name="keywords" content="weekly meeting cost calculator, recurring meeting cost, team meeting cost, weekly sync cost, cost of weekly meeting, recurring meeting calculator">
   <meta name="theme-color" content="#3366cc">
-  <title>Weekly Meeting Cost Calculator | What Your Recurring Meeting Costs</title>
+  <title>Weekly Meeting Cost Calculator: Cost per Year</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/weekly-meeting-cost-calculator/">
 
-  <meta property="og:title" content="Weekly Meeting Cost Calculator | What Your Recurring Meeting Costs">
-  <meta property="og:description" content="See what your recurring weekly team meeting costs per session, per month, and per year. Free, private, no signup.">
+  <meta property="og:title" content="Weekly Meeting Cost Calculator: Cost per Year">
+  <meta property="og:description" content="See what a recurring weekly meeting costs per session, month, quarter and year. Set attendees, length, pay rate and weeks per year. Free, no signup.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/weekly-meeting-cost-calculator/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Weekly Meeting Cost Calculator | What Your Recurring Meeting Costs">
-  <meta name="twitter:description" content="See what your recurring weekly team meeting costs per session, per month, and per year. Free, private, no signup.">
+  <meta name="twitter:title" content="Weekly Meeting Cost Calculator: Cost per Year">
+  <meta name="twitter:description" content="See what a recurring weekly meeting costs per session, month, quarter and year. Set attendees, length, pay rate and weeks per year. Free, no signup.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -39,11 +39,7 @@
   { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/" }, { "@type": "ListItem", "position": 2, "name": "Weekly Meeting Cost Calculator", "item": "https://meetingcalc.com/weekly-meeting-cost-calculator/" } ] }
   </script>
   <script type="application/ld+json">
-  { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-    { "@type": "Question", "name": "How much does a weekly meeting cost?", "acceptedAnswer": { "@type": "Answer", "text": "A one-hour weekly meeting with 6 people at an average loaded rate of $70/hour costs about $420 per session, which is roughly $21,800 a year. Recurring meetings are deceptively expensive because that per-session cost repeats 52 times." } },
-    { "@type": "Question", "name": "Why are recurring meetings so expensive?", "acceptedAnswer": { "@type": "Answer", "text": "Because the cost compounds. A modest weekly meeting that feels harmless multiplies by 52 across the year, and by the number of attendees in the room, so a small standing meeting can quietly outcost a large one-off event." } },
-    { "@type": "Question", "name": "How do I make a recurring meeting cheaper?", "acceptedAnswer": { "@type": "Answer", "text": "Shorten it, trim the invite list to people who act on the outcome, make it every other week instead of weekly, and move pure status updates to a written channel. Even cutting 60 minutes to 40 saves a third of the annual cost." } }
-  ] }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a weekly meeting cost?", "acceptedAnswer": {"@type": "Answer", "text": "A one-hour weekly meeting with 6 people at a $70/hour loaded rate costs about $420 per session — about $20,160 a year over 48 weeks, or $21,840 if it runs all 52. The per-session cost repeats up to 52 times, which is what makes recurring meetings expensive."}}, {"@type": "Question", "name": "Why are recurring meetings so expensive?", "acceptedAnswer": {"@type": "Answer", "text": "The cost compounds. A modest weekly meeting multiplies by the weeks in a year and by the number of attendees, so a small standing meeting can quietly outcost a large one-off event."}}, {"@type": "Question", "name": "How do I make a recurring meeting cheaper?", "acceptedAnswer": {"@type": "Answer", "text": "Shorten it, trim the invite list, move to every other week, and shift status updates to writing. Cutting a 60-minute meeting to 40 saves a third of the annual cost."}}]}
   </script>
 
   <style>
@@ -114,6 +110,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -122,12 +142,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -142,7 +163,7 @@
     <section class="hero">
       <div class="container">
         <h1>Weekly Meeting Cost Calculator</h1>
-        <p>That standing weekly sync feels small — but it runs 52 times a year, billing everyone's salary each time. See what a recurring weekly meeting really costs per session, per month, and per year.</p>
+        <p>That standing weekly sync feels small — but it can run 52 times a year, billing everyone's salary each time. See what a recurring weekly meeting really costs per session, per month, and per year.</p>
       </div>
     </section>
 
@@ -232,15 +253,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How much does a weekly meeting cost?</span><span class="accordion-icon">+</span></button>
-            <div class="accordion-content"><p>A one-hour weekly meeting with 6 people at a $70/hour loaded rate costs about $420 per session — roughly $21,800 a year. The per-session cost repeats up to 52 times, which is what makes recurring meetings expensive.</p></div>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How much does a weekly meeting cost?</span><span class="accordion-icon">+</span></button>
+            <div class="accordion-content"><p>A one-hour weekly meeting with 6 people at a $70/hour loaded rate costs about $420 per session — about $20,160 a year over 48 weeks, or $21,840 if it runs all 52. The per-session cost repeats up to 52 times, which is what makes recurring meetings expensive.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Why are recurring meetings so expensive?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Why are recurring meetings so expensive?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>The cost compounds. A modest weekly meeting multiplies by the weeks in a year and by the number of attendees, so a small standing meeting can quietly outcost a large one-off event.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How do I make a recurring meeting cheaper?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How do I make a recurring meeting cheaper?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Shorten it, trim the invite list, move to every other week, and shift status updates to writing. Cutting a 60-minute meeting to 40 saves a third of the annual cost.</p></div>
           </div>
         </div>
@@ -283,7 +304,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -297,11 +318,11 @@
       function money(v, c, dp) { try { return new Intl.NumberFormat(undefined, { style:'currency', currency:c, maximumFractionDigits: c==='JPY'?0:(dp===undefined?2:dp) }).format(v); } catch (e) { return (SYM[c]||'$') + v.toFixed(dp===undefined?2:dp); } }
       function calc() {
         const c = el.currency.value;
-        const att = parseInt(el.attendees.value) || 0;
-        const hrs = (parseFloat(el.duration.value) || 0) / 60;
-        const rate = parseFloat(el.rate.value) || 0;
+        const att = Math.max(0, parseInt(el.attendees.value) || 0);
+        const hrs = (Math.max(0, parseFloat(el.duration.value) || 0)) / 60;
+        const rate = Math.max(0, parseFloat(el.rate.value) || 0);
         const loaded = parseFloat(el.loaded.value) || 1;
-        const weeks = parseFloat(el.weeks.value) || 0;
+        const weeks = Math.max(0, parseFloat(el.weeks.value) || 0);
         const perMeeting = hrs * att * rate * loaded;
         const perYear = perMeeting * weeks;
         out.meeting.textContent = money(perMeeting, c);
@@ -312,7 +333,7 @@
       }
       document.getElementById('calc-form').addEventListener('input', calc);
       calc();
-      document.querySelectorAll('.accordion-trigger').forEach(t => { t.addEventListener('click', function () { const content = this.nextElementSibling; const icon = this.querySelector('.accordion-icon'); const open = !content.classList.contains('active'); content.classList.toggle('active', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
+      document.querySelectorAll('.accordion-trigger').forEach(t => { t.addEventListener('click', function () { const content = this.nextElementSibling; const icon = this.querySelector('.accordion-icon'); const open = !content.classList.contains('active'); content.classList.toggle('active', open); this.setAttribute('aria-expanded', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
     });
   </script>
 </body>

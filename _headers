@@ -10,5 +10,5 @@
 
 # The embeddable widget must be frameable by other sites
 /widget/*
-  X-Frame-Options: ALLOWALL
+  ! X-Frame-Options
   Content-Security-Policy: frame-ancestors *

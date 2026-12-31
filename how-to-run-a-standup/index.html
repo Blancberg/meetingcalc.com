@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="How to run a daily standup that's fast and useful: the purpose, the format, the three questions, common mistakes, timeboxing, and when to switch to an async standup.">
+  <meta name="description" content="How to run a daily standup in 15 minutes: a minute-by-minute plan, better update examples, common mistakes, and when to go async.">
   <meta name="keywords" content="how to run a daily standup, daily standup meeting, standup format, daily scrum, standup meeting tips, async standup">
   <meta name="theme-color" content="#3366cc">
   <title>How to Run a Daily Standup (That People Don't Dread)</title>
@@ -11,18 +11,18 @@
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/how-to-run-a-standup/">
   <meta property="og:title" content="How to Run a Daily Standup (That People Don&#x27;t Dread)">
-  <meta property="og:description" content="How to run a daily standup that's fast and useful: the purpose, the format, the three questions, common mistakes, timeboxing, and when to switch to an async standup.">
+  <meta property="og:description" content="How to run a daily standup in 15 minutes: a minute-by-minute plan, better update examples, common mistakes, and when to go async.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/how-to-run-a-standup/">
   <meta property="og:type" content="article">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How to Run a Daily Standup (That People Don&#x27;t Dread)">
-  <meta name="twitter:description" content="How to run a daily standup that's fast and useful: the purpose, the format, the three questions, common mistakes, timeboxing, and when to switch to an async standup.">
+  <meta name="twitter:description" content="How to run a daily standup in 15 minutes: a minute-by-minute plan, better update examples, common mistakes, and when to go async.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NZ8E3R1SZR"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NZ8E3R1SZR');</script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Article", "headline": "How to Run a Daily Standup", "description": "How to run a daily standup that's fast and useful: the purpose, the format, the three questions, common mistakes, timeboxing, and when to switch to an async standup.", "image": "https://meetingcalc.com/assets/images/og-image.jpg", "author": {"@type": "Organization", "name": "MeetingCalc", "url": "https://meetingcalc.com"}, "publisher": {"@type": "Organization", "name": "MeetingCalc", "logo": {"@type": "ImageObject", "url": "https://meetingcalc.com/assets/images/icon48.png"}}, "datePublished": "2026-06-04", "dateModified": "2026-06-04", "mainEntityOfPage": "https://meetingcalc.com/how-to-run-a-standup/"}
+  {"@context": "https://schema.org", "@type": "Article", "headline": "How to Run a Daily Standup", "description": "How to run a daily standup in 15 minutes: a minute-by-minute plan, better update examples, common mistakes, and when to go async.", "image": "https://meetingcalc.com/assets/images/og-image.jpg", "author": {"@type": "Organization", "name": "MeetingCalc", "url": "https://meetingcalc.com"}, "publisher": {"@type": "Organization", "name": "MeetingCalc", "logo": {"@type": "ImageObject", "url": "https://meetingcalc.com/assets/images/icon48.png"}}, "datePublished": "2026-06-04", "dateModified": "2026-12-31", "mainEntityOfPage": "https://meetingcalc.com/how-to-run-a-standup/"}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/"}, {"@type": "ListItem", "position": 2, "name": "How to Run a Standup", "item": "https://meetingcalc.com/how-to-run-a-standup/"}]}
@@ -90,6 +90,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -97,12 +121,15 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav><ul>
-          <li><a href="/#calculator">Meeting Cost</a></li>
-          <li><a href="/salary-to-hourly/">Salary &rarr; Hourly</a></li>
-          <li><a href="/resources/">Resources</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-        </ul></nav>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
+          </ul>
+        </nav>
       </div>
     </div>
   </header>
@@ -121,6 +148,18 @@
         <li>What's blocking me?</li>
       </ul>
       <p>Some teams replace this with "walk the board" &mdash; reviewing the work items themselves rather than going person by person, which keeps focus on the work instead of individuals.</p>
+      <p>You don't have to use the three questions. The <a href="https://scrumguides.org/scrum-guide.html" target="_blank" rel="noopener">Scrum Guide</a> lets the team choose any structure, as long as the 15 minutes focus on progress toward the sprint goal and produce a plan for the next day.</p>
+      <h2>A minute-by-minute example for eight people</h2>
+      <ul>
+        <li><strong>0:00:</strong> start on time, whoever is missing. State the sprint goal in one sentence.</li>
+        <li><strong>0:01 to 0:10:</strong> work through the board from right to left, starting with what is closest to done. Ask "what does this need to finish?"</li>
+        <li><strong>0:10 to 0:13:</strong> blockers. Name who will help and when, but don't solve it here.</li>
+        <li><strong>0:13 to 0:15:</strong> read out the follow-up conversations and who is in each. Everyone else leaves.</li>
+      </ul>
+      <p>Put a <a href="/meeting-timer/?min=15&amp;msg=Standup">15-minute timer</a> on the shared screen so nobody has to play referee.</p>
+      <h2>What a useful update sounds like</h2>
+      <p><strong>Vague:</strong> "Yesterday I worked on the login ticket. Today I'll carry on with it. No blockers."</p>
+      <p><strong>Useful:</strong> "Login is done except for password reset, which needs the email template. Dana, can we sort that out straight after this? If so, it goes to review today."</p>
       <div class="callout-soft"><strong>That daily 15 minutes adds up</strong><p>A standup runs ~260 times a year. See what yours costs across the team.</p><a class="btn" href="/standup-cost-calculator/">Open the Standup Cost Calculator →</a></div>
       <h2>Timebox it ruthlessly</h2>
       <p>Fifteen minutes, maximum. The fastest way to ruin a standup is to let it slide into problem-solving. When a real discussion surfaces, "take it offline" &mdash; note it and have the two or three people who care meet after.</p>
@@ -136,9 +175,9 @@
       <p>For distributed or multi-timezone teams, a live standup is often the wrong tool. An async written standup &mdash; each person posts their update to a channel at the start of their day &mdash; removes the scheduling problem and leaves a searchable trail. See <a href="/async-vs-meetings/">async vs meetings</a> and <a href="/meetings-across-time-zones/">meetings across time zones</a>.</p>
     </div>
     <section class="faq"><div class="container"><h2>Frequently Asked Questions</h2><div class="accordion">
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>How long should a daily standup be?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>No more than 15 minutes. If it regularly runs longer, it's drifting into problem-solving — park those discussions and have the few relevant people continue after the standup.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>What are the three standup questions?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>What did I do since the last standup, what will I do before the next one, and what's blocking me? Many teams now prefer to 'walk the board' instead, reviewing work items rather than going person by person.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>Should standups be daily?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Daily suits fast-moving teams, but the right cadence depends on how often coordination is actually needed. Some teams do well with two or three a week, or with async written updates that remove the scheduling problem entirely.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>How long should a daily standup be?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>No more than 15 minutes. If it regularly runs longer, it's drifting into problem-solving — park those discussions and have the few relevant people continue after the standup.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>What are the three standup questions?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>What did I do since the last standup, what will I do before the next one, and what's blocking me? Many teams now prefer to 'walk the board' instead, reviewing work items rather than going person by person.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Should standups be daily?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Daily suits fast-moving teams, but the right cadence depends on how often coordination is actually needed. Some teams do well with two or three a week, or with async written updates that remove the scheduling problem entirely.</p></div></div>
     </div></div></section>
   </main>
   <section class="related"><h2>More free tools &amp; guides</h2><div class="related-grid">
@@ -160,9 +199,9 @@
             <li><a href="/privacy/">Privacy Policy</a></li>
             <li><a href="/terms/">Terms of Use</a></li>
         </ul></div>
-      </div><div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div></div></footer>
+      </div><div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div></div></footer>
   <script>document.getElementById('yr').textContent=new Date().getFullYear();
-    document.querySelectorAll('.accordion-trigger').forEach(function(t){t.addEventListener('click',function(){var c=this.nextElementSibling;var i=this.querySelector('.accordion-icon');var o=!c.classList.contains('active');c.classList.toggle('active',o);if(i)i.textContent=o?'\u2212':'+';});});
+    document.querySelectorAll('.accordion-trigger').forEach(function(t){t.addEventListener('click',function(){var c=this.nextElementSibling;var i=this.querySelector('.accordion-icon');var o=!c.classList.contains('active');c.classList.toggle('active',o); this.setAttribute('aria-expanded', o);if(i)i.textContent=o?'\u2212':'+';});});
   </script>
 </body>
 </html>

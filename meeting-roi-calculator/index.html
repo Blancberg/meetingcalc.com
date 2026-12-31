@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free meeting ROI calculator. Compare what a meeting costs against the value it creates to see its return on investment, net value, and break-even point. No signup.">
+  <meta name="description" content="Compare what a meeting costs with the value you expect from it. See ROI, net value and the break-even point. Free, no signup.">
   <meta name="keywords" content="meeting ROI calculator, meeting return on investment, is this meeting worth it, meeting value calculator, meeting cost benefit, meeting break even">
   <meta name="theme-color" content="#3366cc">
-  <title>Meeting ROI Calculator | Is This Meeting Worth It? | MeetingCalc</title>
+  <title>Meeting ROI Calculator: Is This Meeting Worth It?</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/meeting-roi-calculator/">
 
-  <meta property="og:title" content="Meeting ROI Calculator | Is This Meeting Worth It?">
-  <meta property="og:description" content="Compare what a meeting costs against the value it creates to see its return on investment. Free, private, no signup.">
+  <meta property="og:title" content="Meeting ROI Calculator: Is This Meeting Worth It?">
+  <meta property="og:description" content="Compare what a meeting costs with the value you expect from it. See ROI, net value and the break-even point. Free, no signup.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/meeting-roi-calculator/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Meeting ROI Calculator | Is This Meeting Worth It?">
-  <meta name="twitter:description" content="Compare what a meeting costs against the value it creates to see its return on investment. Free, private, no signup.">
+  <meta name="twitter:title" content="Meeting ROI Calculator: Is This Meeting Worth It?">
+  <meta name="twitter:description" content="Compare what a meeting costs with the value you expect from it. See ROI, net value and the break-even point. Free, no signup.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -59,27 +59,7 @@
 
   <!-- Structured Data: FAQ -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How do you calculate the ROI of a meeting?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Meeting ROI = (value created − meeting cost) ÷ meeting cost, expressed as a percentage. The meeting cost is the loaded hourly cost of everyone attending for the duration. The value created is your honest estimate of the decisions, revenue, time saved, or risk avoided the meeting produced." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is a good ROI for a meeting?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Any positive ROI means the meeting created more value than it cost. Because value estimates are rough, aim comfortably above break-even — a meeting that only just pays for itself is a candidate to shorten, shrink, or replace with an async update." }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I estimate the value a meeting creates?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Think in terms of outcomes: a decision that unblocks a project, revenue moved closer, hours of rework avoided, or risk reduced. Put a conservative dollar figure on it. If you genuinely cannot name any value, that is a strong signal the meeting could be an email." }
-      }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate the ROI of a meeting?", "acceptedAnswer": {"@type": "Answer", "text": "ROI = (value created − meeting cost) ÷ meeting cost, as a percentage. The cost is the loaded hourly cost of everyone attending for the duration; the value is your honest estimate of decisions, revenue, time saved, or risk avoided."}}, {"@type": "Question", "name": "What is a good ROI for a meeting?", "acceptedAnswer": {"@type": "Answer", "text": "Any positive ROI means it created more value than it cost. Because the value figure is an estimate, aim comfortably above break-even. A meeting that only just pays for itself is a candidate to shorten, shrink, or replace."}}, {"@type": "Question", "name": "How do I estimate the value a meeting creates?", "acceptedAnswer": {"@type": "Answer", "text": "Think in outcomes: a decision that unblocks a project, revenue moved closer, hours of rework avoided, or risk reduced — then put a conservative dollar figure on it. If you cannot name any value, that is a strong sign it could be an email."}}]}
   </script>
 
   <style>
@@ -171,6 +151,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -179,12 +183,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -249,14 +254,14 @@
 
           <div class="results" aria-live="polite">
             <div class="headline-rate">
-              <div class="big pos" id="roi">+114%</div>
+              <div class="big pos" id="roi">+198%</div>
               <div class="lbl">return on investment</div>
               <div class="verdict" id="verdict"></div>
             </div>
             <div class="results-grid">
-              <div class="result-item"><span class="k">Meeting cost</span><span class="v" id="cost">$700.00</span></div>
-              <div class="result-item"><span class="k">Net value</span><span class="v" id="net">$800.00</span></div>
-              <div class="result-item"><span class="k">Break-even value</span><span class="v" id="breakeven">$700.00</span></div>
+              <div class="result-item"><span class="k">Meeting cost</span><span class="v" id="cost">$504.00</span></div>
+              <div class="result-item"><span class="k">Net value</span><span class="v" id="net">$996.00</span></div>
+              <div class="result-item"><span class="k">Break-even value</span><span class="v" id="breakeven">$504.00</span></div>
             </div>
           </div>
         </div>
@@ -293,15 +298,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How do you calculate the ROI of a meeting?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How do you calculate the ROI of a meeting?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>ROI = (value created − meeting cost) ÷ meeting cost, as a percentage. The cost is the loaded hourly cost of everyone attending for the duration; the value is your honest estimate of decisions, revenue, time saved, or risk avoided.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>What is a good ROI for a meeting?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>What is a good ROI for a meeting?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Any positive ROI means it created more value than it cost. Because the value figure is an estimate, aim comfortably above break-even. A meeting that only just pays for itself is a candidate to shorten, shrink, or replace.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How do I estimate the value a meeting creates?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How do I estimate the value a meeting creates?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Think in outcomes: a decision that unblocks a project, revenue moved closer, hours of rework avoided, or risk reduced — then put a conservative dollar figure on it. If you cannot name any value, that is a strong sign it could be an email.</p></div>
           </div>
         </div>
@@ -344,7 +349,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -366,19 +371,19 @@
       }
       function calc() {
         const c = el.currency.value;
-        const attendees = parseInt(el.attendees.value) || 0;
-        const duration = parseFloat(el.duration.value) || 0;
-        const rate = parseFloat(el.rate.value) || 0;
+        const attendees = Math.max(0, parseInt(el.attendees.value) || 0);
+        const duration = Math.max(0, parseFloat(el.duration.value) || 0);
+        const rate = Math.max(0, parseFloat(el.rate.value) || 0);
         const loaded = parseFloat(el.loaded.value) || 1;
-        const value = parseFloat(el.value.value) || 0;
+        const value = Math.max(0, parseFloat(el.value.value) || 0);
         const cost = (duration / 60) * attendees * rate * loaded;
         const net = value - cost;
         costEl.textContent = money(cost, c);
         netEl.textContent = money(net, c);
         beEl.textContent = money(cost, c);
         let roi = cost > 0 ? (net / cost) * 100 : 0;
-        const sign = roi >= 0 ? '+' : '';
-        roiEl.textContent = sign + roi.toFixed(0) + '%';
+        const sign = roi > 0 ? '+' : '';
+        roiEl.textContent = cost > 0 ? sign + Math.round(roi).toLocaleString() + '%' : '–';
         roiEl.classList.toggle('pos', roi >= 0);
         roiEl.classList.toggle('neg', roi < 0);
         let v;
@@ -396,7 +401,7 @@
           const content = this.nextElementSibling;
           const icon = this.querySelector('.accordion-icon');
           const open = !content.classList.contains('active');
-          content.classList.toggle('active', open);
+          content.classList.toggle('active', open); this.setAttribute('aria-expanded', open);
           if (icon) icon.textContent = open ? '−' : '+';
         });
       });

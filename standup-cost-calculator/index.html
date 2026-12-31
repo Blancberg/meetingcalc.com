@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free daily standup cost calculator. See what your team's daily standup or scrum meeting really costs per day, week, month, and year. Adjust team size, length, and pay rate.">
+  <meta name="description" content="See what a daily standup or scrum costs your team per day, week, month and year. Set team size, length, days per week and pay rate. Free, no signup.">
   <meta name="keywords" content="standup cost calculator, daily standup cost, scrum meeting cost, standup meeting calculator, cost of daily standup, agile meeting cost">
   <meta name="theme-color" content="#3366cc">
-  <title>Daily Standup Cost Calculator | What Your Scrum Standup Really Costs</title>
+  <title>Daily Standup Cost Calculator: Per Day, Week &amp; Year</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/standup-cost-calculator/">
 
-  <meta property="og:title" content="Daily Standup Cost Calculator | What Your Scrum Standup Really Costs">
-  <meta property="og:description" content="See what your team's daily standup really costs per day, week, month, and year. Free, private, no signup.">
+  <meta property="og:title" content="Daily Standup Cost Calculator: Per Day, Week &amp; Year">
+  <meta property="og:description" content="See what a daily standup or scrum costs your team per day, week, month and year. Set team size, length, days per week and pay rate. Free, no signup.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/standup-cost-calculator/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Daily Standup Cost Calculator | What Your Scrum Standup Really Costs">
-  <meta name="twitter:description" content="See what your team's daily standup really costs per day, week, month, and year. Free, private, no signup.">
+  <meta name="twitter:title" content="Daily Standup Cost Calculator: Per Day, Week &amp; Year">
+  <meta name="twitter:description" content="See what a daily standup or scrum costs your team per day, week, month and year. Set team size, length, days per week and pay rate. Free, no signup.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -59,27 +59,7 @@
 
   <!-- Structured Data: FAQ -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How much does a daily standup cost?",
-        "acceptedAnswer": { "@type": "Answer", "text": "A 15-minute daily standup with 8 people earning an average loaded rate of $70/hour costs about $140 per day, roughly $700 per week and over $33,000 per year. The exact figure depends on team size, length, pay rates, and how many days a week you meet." }
-      },
-      {
-        "@type": "Question",
-        "name": "Are daily standups worth the cost?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Standups can be very worthwhile when they are short, focused on blockers, and kept to the people who need them. They become expensive when they drift into status theatre, run long, or include people who only listen. Use the annual figure to decide whether the format is earning its cost." }
-      },
-      {
-        "@type": "Question",
-        "name": "How can we make standups cheaper without losing value?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Keep them to 15 minutes or less, stand up (literally) to discourage rambling, move detailed discussions to a smaller follow-up, consider async written standups a few days a week, and only invite people who act on the information." }
-      }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a daily standup cost?", "acceptedAnswer": {"@type": "Answer", "text": "A 15-minute standup with 8 people at a $70/hour loaded rate costs about $140 per day — $700 a week and about $36,400 a year. Adjust the inputs above for your exact team."}}, {"@type": "Question", "name": "Are daily standups worth the cost?", "acceptedAnswer": {"@type": "Answer", "text": "They can be, when they are short, focused on blockers, and limited to the people who need them. They get expensive when they run long, turn into status theatre, or include passive listeners. Use the annual figure to judge whether the format is earning its keep."}}, {"@type": "Question", "name": "How can we make standups cheaper without losing value?", "acceptedAnswer": {"@type": "Answer", "text": "Cap them at 15 minutes, literally stand up, move detail to a smaller follow-up, try async written updates a few days a week, and only invite people who act on the information."}}]}
   </script>
 
   <style>
@@ -165,6 +145,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -173,12 +177,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary → Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -268,7 +273,7 @@
       <p>The math is straightforward: <strong>cost per standup = (length in hours) × team size × average hourly rate × loaded multiplier</strong>. We then project that across your meeting days to show weekly, monthly, and annual totals. The loaded multiplier accounts for benefits, payroll taxes, and overhead, so the figure reflects what the standup actually costs the business rather than just take-home pay.</p>
 
       <h2>Why a "quick" standup is more expensive than it feels</h2>
-      <p>Fifteen minutes feels trivial. But a daily standup runs roughly 260 times a year, and you are paying every attendee for every one of those sessions. An eight-person team can easily spend the equivalent of a junior salary on standups alone — before counting the context-switching cost of stopping focused work to attend.</p>
+      <p>Fifteen minutes feels trivial. But a daily standup runs roughly 260 times a year, and you are paying every attendee for every one of those sessions. With the starting values above, an eight-person team spends about $36,400 a year on standups alone — before counting the context-switching cost of stopping focused work to attend.</p>
 
       <h2>Making standups earn their cost</h2>
       <ul>
@@ -286,15 +291,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How much does a daily standup cost?</span><span class="accordion-icon">+</span></button>
-            <div class="accordion-content"><p>A 15-minute standup with 8 people at a $70/hour loaded rate costs about $140 per day — roughly $700 a week and over $33,000 a year. Adjust the inputs above for your exact team.</p></div>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How much does a daily standup cost?</span><span class="accordion-icon">+</span></button>
+            <div class="accordion-content"><p>A 15-minute standup with 8 people at a $70/hour loaded rate costs about $140 per day — $700 a week and about $36,400 a year. Adjust the inputs above for your exact team.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Are daily standups worth the cost?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Are daily standups worth the cost?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>They can be, when they are short, focused on blockers, and limited to the people who need them. They get expensive when they run long, turn into status theatre, or include passive listeners. Use the annual figure to judge whether the format is earning its keep.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How can we make standups cheaper without losing value?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How can we make standups cheaper without losing value?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Cap them at 15 minutes, literally stand up, move detail to a smaller follow-up, try async written updates a few days a week, and only invite people who act on the information.</p></div>
           </div>
         </div>
@@ -337,7 +342,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -361,10 +366,10 @@
       }
       function calc() {
         const c = el.currency.value;
-        const team = parseInt(el.team.value) || 0;
-        const mins = parseFloat(el.minutes.value) || 0;
-        const days = parseFloat(el.days.value) || 0;
-        const rate = parseFloat(el.rate.value) || 0;
+        const team = Math.max(0, parseInt(el.team.value) || 0);
+        const mins = Math.max(0, parseFloat(el.minutes.value) || 0);
+        const days = Math.max(0, parseFloat(el.days.value) || 0);
+        const rate = Math.max(0, parseFloat(el.rate.value) || 0);
         const loaded = parseFloat(el.loaded.value) || 1;
         const hours = mins / 60;
         const effRate = rate * loaded;
@@ -388,7 +393,7 @@
           const content = this.nextElementSibling;
           const icon = this.querySelector('.accordion-icon');
           const open = !content.classList.contains('active');
-          content.classList.toggle('active', open);
+          content.classList.toggle('active', open); this.setAttribute('aria-expanded', open);
           if (icon) icon.textContent = open ? '−' : '+';
         });
       });

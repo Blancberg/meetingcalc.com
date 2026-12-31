@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A guide to retrospective meetings: what a retro is, why it matters, popular formats like Start-Stop-Continue and 4Ls, how to run one (in person or remote), and anti-patterns to avoid.">
+  <meta name="description" content="How to run a retrospective: four formats, a 60-minute plan, how long it should last, and how to turn complaints into actions.">
   <meta name="keywords" content="retrospective meetings, sprint retrospective, retro ideas, start stop continue, retrospective formats, how to run a retrospective">
   <meta name="theme-color" content="#3366cc">
   <title>Retrospective Meetings: Formats, Ideas &amp; How to Run One</title>
@@ -11,18 +11,18 @@
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/retrospective-meetings/">
   <meta property="og:title" content="Retrospective Meetings: Formats, Ideas &amp; How to Run One">
-  <meta property="og:description" content="A guide to retrospective meetings: what a retro is, why it matters, popular formats like Start-Stop-Continue and 4Ls, how to run one (in person or remote), and anti-patterns to avoid.">
+  <meta property="og:description" content="How to run a retrospective: four formats, a 60-minute plan, how long it should last, and how to turn complaints into actions.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/retrospective-meetings/">
   <meta property="og:type" content="article">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Retrospective Meetings: Formats, Ideas &amp; How to Run One">
-  <meta name="twitter:description" content="A guide to retrospective meetings: what a retro is, why it matters, popular formats like Start-Stop-Continue and 4Ls, how to run one (in person or remote), and anti-patterns to avoid.">
+  <meta name="twitter:description" content="How to run a retrospective: four formats, a 60-minute plan, how long it should last, and how to turn complaints into actions.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NZ8E3R1SZR"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-NZ8E3R1SZR');</script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "Article", "headline": "Retrospective Meetings", "description": "A guide to retrospective meetings: what a retro is, why it matters, popular formats like Start-Stop-Continue and 4Ls, how to run one (in person or remote), and anti-patterns to avoid.", "image": "https://meetingcalc.com/assets/images/og-image.jpg", "author": {"@type": "Organization", "name": "MeetingCalc", "url": "https://meetingcalc.com"}, "publisher": {"@type": "Organization", "name": "MeetingCalc", "logo": {"@type": "ImageObject", "url": "https://meetingcalc.com/assets/images/icon48.png"}}, "datePublished": "2026-06-04", "dateModified": "2026-06-04", "mainEntityOfPage": "https://meetingcalc.com/retrospective-meetings/"}
+  {"@context": "https://schema.org", "@type": "Article", "headline": "Retrospective Meetings", "description": "How to run a retrospective: four formats, a 60-minute plan, how long it should last, and how to turn complaints into actions.", "image": "https://meetingcalc.com/assets/images/og-image.jpg", "author": {"@type": "Organization", "name": "MeetingCalc", "url": "https://meetingcalc.com"}, "publisher": {"@type": "Organization", "name": "MeetingCalc", "logo": {"@type": "ImageObject", "url": "https://meetingcalc.com/assets/images/icon48.png"}}, "datePublished": "2026-06-04", "dateModified": "2026-12-31", "mainEntityOfPage": "https://meetingcalc.com/retrospective-meetings/"}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/"}, {"@type": "ListItem", "position": 2, "name": "Retrospective Meetings", "item": "https://meetingcalc.com/retrospective-meetings/"}]}
@@ -90,6 +90,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -97,12 +121,15 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav><ul>
-          <li><a href="/#calculator">Meeting Cost</a></li>
-          <li><a href="/salary-to-hourly/">Salary &rarr; Hourly</a></li>
-          <li><a href="/resources/">Resources</a></li>
-          <li><a href="/#faq">FAQ</a></li>
-        </ul></nav>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
+          </ul>
+        </nav>
       </div>
     </div>
   </header>
@@ -131,6 +158,26 @@
         <li>Decide on one to three concrete actions with owners &mdash; not ten.</li>
         <li>Review last retro's actions at the start of the next one.</li>
       </ol>
+      <h2>How long should a retrospective be?</h2>
+      <p>The <a href="https://scrumguides.org/scrum-guide.html" target="_blank" rel="noopener">Scrum Guide</a> sets a maximum of three hours for a one-month sprint, and less for shorter ones. For a two-week sprint, 60 to 90 minutes is common. Here is a 60-minute plan:</p>
+      <ul>
+        <li><strong>5 min:</strong> did last time's actions happen?</li>
+        <li><strong>10 min:</strong> everyone writes notes in silence</li>
+        <li><strong>15 min:</strong> group the notes and vote on two themes</li>
+        <li><strong>15 min:</strong> discuss causes, not symptoms</li>
+        <li><strong>10 min:</strong> choose one or two changes to try</li>
+        <li><strong>5 min:</strong> name an owner and how you will check</li>
+      </ul>
+      <p><a href="/meeting-agenda-template/?type=retro">Open this retro in the agenda builder</a>.</p>
+      <h2>Turn a complaint into an action</h2>
+      <table>
+        <thead><tr><th>Too vague</th><th>Something you can try</th></tr></thead>
+        <tbody>
+          <tr><td>"Communicate better"</td><td>Post a two-line update in the project channel by 4 p.m. every Tuesday and Thursday. Owner: Sam.</td></tr>
+          <tr><td>"Reviews are too slow"</td><td>First review within one working day. If not, raise it at standup. Owner: Dana. Check in two weeks.</td></tr>
+          <tr><td>"Too many meetings"</td><td>Cancel the Thursday sync for two sprints and see what we miss. Owner: Priya.</td></tr>
+        </tbody>
+      </table>
       <h2>Remote retros</h2>
       <p>For distributed teams, a shared digital board where everyone adds notes at once works well &mdash; it gives remote participants an equal voice. The same principles as <a href="/inclusive-meetings/">inclusive meetings</a> and <a href="/hybrid-meetings/">hybrid meetings</a> apply.</p>
       <h2>Anti-patterns to avoid</h2>
@@ -142,9 +189,9 @@
       </ul>
     </div>
     <section class="faq"><div class="container"><h2>Frequently Asked Questions</h2><div class="accordion">
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>What is a retrospective meeting?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>A regular meeting where a team reflects on how it has been working and agrees specific improvements. It focuses on the process rather than the work, and it's deliberately blameless — the aim is to improve the system, not to point fingers.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>What are good retrospective formats?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Start-Stop-Continue is the simplest; 4Ls (Liked, Learned, Lacked, Longed for), Mad-Sad-Glad, and Sailboat are popular alternatives. Rotate them so the retro stays fresh rather than becoming a rote ritual.</p></div></div>
-          <div class="accordion-item"><button type="button" class="accordion-trigger"><span>How long should a retrospective be?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Typically 45–90 minutes depending on the length of the period being reviewed. The key is to leave with one to three concrete, owned actions rather than a long list nobody acts on.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>What is a retrospective meeting?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>A regular meeting where a team reflects on how it has been working and agrees specific improvements. It focuses on the process rather than the work, and it's deliberately blameless — the aim is to improve the system, not to point fingers.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>What are good retrospective formats?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Start-Stop-Continue is the simplest; 4Ls (Liked, Learned, Lacked, Longed for), Mad-Sad-Glad, and Sailboat are popular alternatives. Rotate them so the retro stays fresh rather than becoming a rote ritual.</p></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>How long should a retrospective be?</span><span class="accordion-icon">+</span></button><div class="accordion-content"><p>Typically 45–90 minutes depending on the length of the period being reviewed. The key is to leave with one to three concrete, owned actions rather than a long list nobody acts on.</p></div></div>
     </div></div></section>
   </main>
   <section class="related"><h2>More free tools &amp; guides</h2><div class="related-grid">
@@ -166,9 +213,9 @@
             <li><a href="/privacy/">Privacy Policy</a></li>
             <li><a href="/terms/">Terms of Use</a></li>
         </ul></div>
-      </div><div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div></div></footer>
+      </div><div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div></div></footer>
   <script>document.getElementById('yr').textContent=new Date().getFullYear();
-    document.querySelectorAll('.accordion-trigger').forEach(function(t){t.addEventListener('click',function(){var c=this.nextElementSibling;var i=this.querySelector('.accordion-icon');var o=!c.classList.contains('active');c.classList.toggle('active',o);if(i)i.textContent=o?'\u2212':'+';});});
+    document.querySelectorAll('.accordion-trigger').forEach(function(t){t.addEventListener('click',function(){var c=this.nextElementSibling;var i=this.querySelector('.accordion-icon');var o=!c.classList.contains('active');c.classList.toggle('active',o); this.setAttribute('aria-expanded', o);if(i)i.textContent=o?'\u2212':'+';});});
   </script>
 </body>
 </html>

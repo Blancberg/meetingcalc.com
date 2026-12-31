@@ -55,7 +55,7 @@
       }
     },
     "datePublished": "2025-05-07",
-    "dateModified": "2026-08-27",
+    "dateModified": "2026-12-31",
     "mainEntityOfPage": "https://meetingcalc.com/decision-making-meetings/"
   }
   </script>
@@ -475,6 +475,30 @@
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/"}, {"@type": "ListItem", "position": 2, "name": "Decision-Making Meetings", "item": "https://meetingcalc.com/decision-making-meetings/"}]}
   </script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <!-- Skip to content for accessibility -->
@@ -484,13 +508,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Calculator</a></li>
-            <li><a href="/#features">Features</a></li>
-            <li><a href="/#how-to">How It Works</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -504,7 +528,7 @@
     <section class="page-header">
       <div class="container">
         <h1>Decision-Making Meetings</h1>
-        <p style="color: var(--light-text); font-size: 0.9rem; margin-top: 0.5rem;">Updated August 27, 2026 · By the MeetingCalc team</p>
+        <p style="color: var(--light-text); font-size: 0.9rem; margin-top: 0.5rem;">Updated December 31, 2026 · By the MeetingCalc team</p>
         <p>What a decision-making meeting is for, the frameworks that get a group to an actual decision, and how to make it stick afterwards</p>
       </div>
     </section>
@@ -512,7 +536,6 @@
     <article class="article-container">
       <div class="article-header">
         <h2>Effective Decision-Making in Meetings: A Comprehensive Guide</h2>
-        <div class="meta">Published: May 7, 2025 | Last Updated: May 7, 2025</div>
       </div>
       
       <div class="table-of-contents">
@@ -556,7 +579,7 @@
             </ul>
           </div>
           
-          <p>This comprehensive guide will walk you through a proven 10-step approach to making better decisions in your meetings. Whether you're leading small team discussions or facilitating board-level strategic choices, these evidence-based techniques will help you transform your decision-making process.</p>
+          <p>This comprehensive guide will walk you through a 10-step approach to making better decisions in your meetings. Whether you're leading small team discussions or facilitating board-level strategic choices, these evidence-based techniques will help you transform your decision-making process.</p>
         </section>
         
         <section id="preparation" class="article-section">
@@ -1093,7 +1116,7 @@
               <li><strong>Support check:</strong> "Can everyone support this decision?" (Note: support ≠ agree)</li>
               <li><strong>Next steps:</strong> "Our next actions will be..."</li>
             </ol>
-            <p>This 5-minute investment significantly increases implementation success rates.</p>
+            <p>These five minutes catch misunderstandings while everyone is still in the room.</p>
           </div>
           
           <p>Decisions with strong consensus and commitment are much more likely to be implemented well than decisions of equal quality with weak buy-in. The time invested in building consensus typically pays for itself many times over in reduced resistance and faster implementation.</p>
@@ -1500,7 +1523,7 @@
         </div>
       </div>
       <div class="copyright">
-        <p>&copy; <span class="copyright-year">2026</span> MeetingCalc. All rights reserved.</p>
+        <p>&copy; <span class="copyright-year">2027</span> MeetingCalc. All rights reserved.</p>
       </div>
     </div>
   </footer>

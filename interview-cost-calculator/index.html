@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Free interview cost calculator. See what interviewing candidates costs in interviewer salary time &mdash; per interview, per hire, and per year. Adjust panel size, length, and rounds.">
+  <meta name="description" content="Work out what interviews cost in staff time. Enter interviewers, length, interviews per hire and hires a year to see the full cost.">
   <meta name="keywords" content="interview cost calculator, cost per interview, cost of interviewing candidates, interviewer time cost, cost per hire calculator, hiring interview cost">
   <meta name="theme-color" content="#3366cc">
-  <title>Interview Cost Calculator | Cost of Interviewing Candidates</title>
+  <title>Interview Cost Calculator: Cost per Interview &amp; Hire</title>
 
   <link rel="icon" href="https://meetingcalc.com/assets/images/icon48.png" sizes="48x48">
   <link rel="apple-touch-icon" href="https://meetingcalc.com/assets/images/icon48.png">
   <link rel="canonical" href="https://meetingcalc.com/interview-cost-calculator/">
 
-  <meta property="og:title" content="Interview Cost Calculator | Cost of Interviewing Candidates">
-  <meta property="og:description" content="Free interview cost calculator. See what interviewing candidates costs in interviewer salary time &mdash; per interview, per hire, and per year. Adjust panel size, length, and rounds.">
+  <meta property="og:title" content="Interview Cost Calculator: Cost per Interview &amp; Hire">
+  <meta property="og:description" content="Work out what interviews cost in staff time. Enter interviewers, length, interviews per hire and hires a year to see the full cost.">
   <meta property="og:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
   <meta property="og:url" content="https://meetingcalc.com/interview-cost-calculator/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Interview Cost Calculator | Cost of Interviewing Candidates">
-  <meta name="twitter:description" content="Free interview cost calculator. See what interviewing candidates costs in interviewer salary time &mdash; per interview, per hire, and per year. Adjust panel size, length, and rounds.">
+  <meta name="twitter:title" content="Interview Cost Calculator: Cost per Interview &amp; Hire">
+  <meta name="twitter:description" content="Work out what interviews cost in staff time. Enter interviewers, length, interviews per hire and hires a year to see the full cost.">
   <meta name="twitter:image" content="https://meetingcalc.com/assets/images/og-image.jpg">
 
   <!-- Google tag (gtag.js) -->
@@ -39,7 +39,7 @@
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://meetingcalc.com/"}, {"@type": "ListItem", "position": 2, "name": "Interview Cost Calculator", "item": "https://meetingcalc.com/interview-cost-calculator/"}]}
   </script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does it cost to interview a candidate?", "acceptedAnswer": {"@type": "Answer", "text": "Counting interviewer salary time, a 45-minute interview with a 3-person panel at a $105/hour loaded rate costs about $236. Across 8 interviews to fill a role that's roughly $1,900 in interviewer time per hire &mdash; before recruiter time and tools."}}, {"@type": "Question", "name": "Does interviewer time really count as a cost?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Interviewers are paid employees, and the hours they spend interviewing are hours not spent on their own work. For high-volume hiring it's one of the largest hidden costs in the whole process."}}, {"@type": "Question", "name": "How can we lower our cost per hire?", "acceptedAnswer": {"@type": "Answer", "text": "Cut redundant interview rounds, use structured scorecards, keep panels small and focused, and screen earlier so only strong candidates reach late-stage interviews. Fewer, better interviews usually beat more interviews."}}]}
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does it cost to interview a candidate?", "acceptedAnswer": {"@type": "Answer", "text": "Counting interviewer salary time, a 45-minute interview with a 3-person panel at a $105/hour loaded rate costs about $236. Across 8 interviews to fill a role that's roughly $1,900 in interviewer time per hire — before recruiter time and tools."}}, {"@type": "Question", "name": "Does interviewer time really count as a cost?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Interviewers are paid employees, and the hours they spend interviewing are hours not spent on their own work. For high-volume hiring it's one of the largest hidden costs in the whole process."}}, {"@type": "Question", "name": "How can we lower our cost per hire?", "acceptedAnswer": {"@type": "Answer", "text": "Cut redundant interview rounds, use structured scorecards, keep panels small and focused, and screen earlier so only strong candidates reach late-stage interviews. Fewer, better interviews usually beat more interviews."}}]}
   </script>
 
   <style>
@@ -117,6 +117,30 @@
     .copyright { margin-top: 2rem; text-align: center; color: #ddd; font-size: 0.9rem; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3842191947397990" crossorigin="anonymous"></script>
+  <style id="site-common">
+    header a.logo { text-decoration: none; }
+    html { scroll-padding-top: 90px; }
+    .header-content { flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+    header nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; }
+    header nav ul li { margin-left: 0; }
+    header nav ul li a { display: inline-block; padding: 0.25rem 0; }
+    :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .accordion-content { visibility: hidden; }
+    .accordion-content.active { visibility: visible; max-height: 1600px; }
+    @media (max-width: 768px) {
+      header { position: static; }
+      html { scroll-padding-top: 0; }
+      header nav ul { gap: 0 1rem; font-size: 0.95rem; }
+      header nav ul li a { padding: 0.4rem 0; }
+      .prose table, .wrap table, .article-section table { display: block; overflow-x: auto; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .cta-button:not(.secondary), .callout-soft a.btn, .seg button.active, .copy-btn:not(.copied), .actions button:not(.sec):not(.copied), .skip-link { background-color: #2f5fd0; color: #fff; }
+      .timer-card:not(.over), .ticker, .cross-promo, .callout { background: linear-gradient(135deg, #2f5fd0, #24489e) !important; }
+      .cross-promo a, .callout a, .timer-card button.primary, .controls button.primary, .ticker-controls button:hover { color: #24489e !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -125,12 +149,13 @@
     <div class="container">
       <div class="header-content">
         <a href="/" class="logo">MeetingCalc</a>
-        <nav>
+        <nav aria-label="Main">
           <ul>
-            <li><a href="/#calculator">Meeting Cost</a></li>
-            <li><a href="/salary-to-hourly/">Salary &rarr; Hourly</a></li>
-            <li><a href="/resources/">Resources</a></li>
-            <li><a href="/#faq">FAQ</a></li>
+            <li><a href="/#calculator">Cost Calculator</a></li>
+            <li><a href="/meeting-timer/">Meeting Timer</a></li>
+            <li><a href="/meeting-agenda-template/">Agenda Builder</a></li>
+            <li><a href="/meeting-timezone-planner/">Time Zones</a></li>
+            <li><a href="/resources/">All Tools &amp; Guides</a></li>
           </ul>
         </nav>
       </div>
@@ -162,10 +187,10 @@
             <div class="form-group"><label for="loaded">Loaded Cost Multiplier</label><select id="loaded"><option value="1">None (1.0×)</option><option value="1.25">Light (1.25×)</option><option value="1.4" selected>Standard (1.4×)</option><option value="1.6">Heavy (1.6×)</option></select></div>
           </form>
           <div class="results" aria-live="polite">
-            <div class="headline-rate"><div class="big" id="per-year">$151,200</div><div class="lbl">interviewer time per year</div></div>
+            <div class="headline-rate"><div class="big" id="per-year">$22,680</div><div class="lbl">interviewer time per year</div></div>
             <div class="results-grid">
-              <div class="result-item"><span class="k">Per interview</span><span class="v" id="per-interview">$118</span></div>
-              <div class="result-item"><span class="k">Per hire</span><span class="v" id="per-hire">$945</span></div>
+              <div class="result-item"><span class="k">Per interview</span><span class="v" id="per-interview">$236</span></div>
+              <div class="result-item"><span class="k">Per hire</span><span class="v" id="per-hire">$1,890</span></div>
               <div class="result-item"><span class="k">Hours per hire</span><span class="v" id="hours-hire">18</span></div>
               <div class="result-item"><span class="k">Interviewer hours / year</span><span class="v" id="hours-year">216</span></div>
             </div>
@@ -198,15 +223,15 @@
         <h2>Frequently Asked Questions</h2>
         <div class="accordion">
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How much does it cost to interview a candidate?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How much does it cost to interview a candidate?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Counting interviewer salary time, a 45-minute interview with a 3-person panel at a $105/hour loaded rate costs about $236. Across 8 interviews to fill a role that's roughly $1,900 in interviewer time per hire &mdash; before recruiter time and tools.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>Does interviewer time really count as a cost?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>Does interviewer time really count as a cost?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Yes. Interviewers are paid employees, and the hours they spend interviewing are hours not spent on their own work. For high-volume hiring it's one of the largest hidden costs in the whole process.</p></div>
           </div>
           <div class="accordion-item">
-            <button type="button" class="accordion-trigger"><span>How can we lower our cost per hire?</span><span class="accordion-icon">+</span></button>
+            <button type="button" class="accordion-trigger" aria-expanded="false"><span>How can we lower our cost per hire?</span><span class="accordion-icon">+</span></button>
             <div class="accordion-content"><p>Cut redundant interview rounds, use structured scorecards, keep panels small and focused, and screen earlier so only strong candidates reach late-stage interviews. Fewer, better interviews usually beat more interviews.</p></div>
           </div>
         </div>
@@ -249,7 +274,7 @@
           </ul>
         </div>
       </div>
-      <div class="copyright"><p>&copy; <span id="yr">2026</span> MeetingCalc. All rights reserved.</p></div>
+      <div class="copyright"><p>&copy; <span id="yr">2027</span> MeetingCalc. All rights reserved.</p></div>
     </div>
   </footer>
 
@@ -259,10 +284,10 @@
       var SYM={USD:'$',EUR:'\u20ac',GBP:'\u00a3',JPY:'\u00a5',CAD:'C$',AUD:'A$',CHF:'Fr ',INR:'\u20b9'};
       function money(v,c,dp){try{return new Intl.NumberFormat(undefined,{style:'currency',currency:c,maximumFractionDigits:c==='JPY'?0:(dp===undefined?2:dp)}).format(v);}catch(e){return (SYM[c]||'$')+v.toFixed(dp===undefined?2:dp);}}
       var g=function(id){return document.getElementById(id);};
-      function calc(){var c=g('currency').value;var ivs=parseInt(g('interviewers').value)||0;var hrs=(parseFloat(g('minutes').value)||0)/60;var rounds=parseFloat(g('rounds').value)||0;var rate=parseFloat(g('rate').value)||0;var hires=parseFloat(g('hires').value)||0;var loaded=parseFloat(g('loaded').value)||1;var perInterview=hrs*ivs*rate*loaded;var perHire=perInterview*rounds;var perYear=perHire*hires;g('per-interview').textContent=money(perInterview,c,0);g('per-hire').textContent=money(perHire,c,0);g('per-year').textContent=money(perYear,c,0);g('hours-hire').textContent=Math.round(hrs*ivs*rounds).toLocaleString();g('hours-year').textContent=Math.round(hrs*ivs*rounds*hires).toLocaleString();}
+      function calc(){var c=g('currency').value;var ivs=Math.max(0, parseInt(g('interviewers').value) || 0);var hrs=(Math.max(0, parseFloat(g('minutes').value) || 0))/60;var rounds=Math.max(0, parseFloat(g('rounds').value) || 0);var rate=Math.max(0, parseFloat(g('rate').value) || 0);var hires=Math.max(0, parseFloat(g('hires').value) || 0);var loaded=parseFloat(g('loaded').value)||1;var perInterview=hrs*ivs*rate*loaded;var perHire=perInterview*rounds;var perYear=perHire*hires;g('per-interview').textContent=money(perInterview,c,0);g('per-hire').textContent=money(perHire,c,0);g('per-year').textContent=money(perYear,c,0);g('hours-hire').textContent=Math.round(hrs*ivs*rounds).toLocaleString();g('hours-year').textContent=Math.round(hrs*ivs*rounds*hires).toLocaleString();}
       g('calc-form').addEventListener('input',calc);calc();
     })();
-    document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var content = this.nextElementSibling; var icon = this.querySelector('.accordion-icon'); var open = !content.classList.contains('active'); content.classList.toggle('active', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
+    document.querySelectorAll('.accordion-trigger').forEach(function (t) { t.addEventListener('click', function () { var content = this.nextElementSibling; var icon = this.querySelector('.accordion-icon'); var open = !content.classList.contains('active'); content.classList.toggle('active', open); this.setAttribute('aria-expanded', open); if (icon) icon.textContent = open ? '−' : '+'; }); });
   </script>
 </body>
 </html>
